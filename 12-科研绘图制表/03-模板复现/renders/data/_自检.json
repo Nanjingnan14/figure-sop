@@ -1,0 +1,1060 @@
+{
+ "summary": {
+  "n": 24,
+  "dpi_mm_pass": 24,
+  "min_pt_pass": 24,
+  "gray_pass": 24,
+  "vector_pass": 24,
+  "min_pt_en": 6.0,
+  "min_pt_zh": 7.0,
+  "gray_min_gap": 29.8,
+  "mm_diff_max": 0.08,
+  "chars_min": 50,
+  "fails": []
+ },
+ "conclusion": "24 组（22 组中英＋2 组中文期刊样式）四项全过：PNG 标 300 dpi，宽度反算与目标差最大 0.08 mm；PDF 最小字号英 6.0 pt（≥5）、中 7.0 pt（≥7）；系列色灰度最小差 29.8（≥8）；PDF 文本层最少 50 字（矢量可提）。异常 0 项。",
+ "items": [
+  {
+   "stem": "D1_en",
+   "code": "D1",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     661
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     55.96
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 99,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D1_zh",
+   "code": "D1",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     590
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     49.95
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 114,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D2_en",
+   "code": "D2",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     826
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     69.93
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 260,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    0.0
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D2_zh",
+   "code": "D2",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     732
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     61.98
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 132,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    0.0
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D3_en",
+   "code": "D3",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     625
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     52.92
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 126,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    0.0
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D3_zh",
+   "code": "D3",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     555
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     46.99
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 80,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    0.0
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D4_en",
+   "code": "D4",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     1417
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     119.97
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 281,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    0.0
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D4_zh",
+   "code": "D4",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     1275
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     107.95
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 129,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    0.0
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D5_en",
+   "code": "D5",
+   "lang": "en",
+   "png": {
+    "px": [
+     2125,
+     1452
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     122.94
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 369,
+    "min_pt": 6.0,
+    "max_pt": 7.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D5_zh",
+   "code": "D5",
+   "lang": "zh",
+   "png": {
+    "px": [
+     2007,
+     1370
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     115.99
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 224,
+    "min_pt": 8.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D6_en",
+   "code": "D6",
+   "lang": "en",
+   "png": {
+    "px": [
+     2125,
+     1523
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     128.95
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 264,
+    "min_pt": 6.0,
+    "max_pt": 7.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D6_zh",
+   "code": "D6",
+   "lang": "zh",
+   "png": {
+    "px": [
+     2007,
+     1429
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     120.99
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 95,
+    "min_pt": 7.5,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D7_en",
+   "code": "D7",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     826
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     69.93
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 154,
+    "min_pt": 7.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2"
+   ],
+   "gray": [
+    108.9
+   ],
+   "gray_min_gap": 255.0,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D7_zh",
+   "code": "D7",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     732
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     61.98
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 71,
+    "min_pt": 8.0,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2"
+   ],
+   "gray": [
+    108.9
+   ],
+   "gray_min_gap": 255.0,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D7_zh_journal",
+   "code": "D7",
+   "lang": "zh_journal",
+   "png": {
+    "px": [
+     944,
+     897
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     75.95
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 106,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2"
+   ],
+   "gray": [
+    108.9
+   ],
+   "gray_min_gap": 255.0,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D8_en",
+   "code": "D8",
+   "lang": "en",
+   "png": {
+    "px": [
+     2125,
+     944
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     79.93
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 131,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#000000",
+    "#0072B2"
+   ],
+   "gray": [
+    0.0,
+    108.9
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D8_zh",
+   "code": "D8",
+   "lang": "zh",
+   "png": {
+    "px": [
+     2007,
+     897
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     75.95
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 92,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#000000",
+    "#0072B2"
+   ],
+   "gray": [
+    0.0,
+    108.9
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D8_zh_journal",
+   "code": "D8",
+   "lang": "zh_journal",
+   "png": {
+    "px": [
+     2007,
+     1062
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     89.92
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 130,
+    "min_pt": 7.0,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#000000",
+    "#0072B2"
+   ],
+   "gray": [
+    0.0,
+    108.9
+   ],
+   "gray_min_gap": 108.9,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D9_en",
+   "code": "D9",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     826
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     69.93
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 373,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#000000",
+    "#6E6E6E"
+   ],
+   "gray": [
+    0.0,
+    110.0
+   ],
+   "gray_min_gap": 110.0,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D9_zh",
+   "code": "D9",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     732
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     61.98
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 93,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#000000",
+    "#6E6E6E"
+   ],
+   "gray": [
+    0.0,
+    110.0
+   ],
+   "gray_min_gap": 110.0,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D10_en",
+   "code": "D10",
+   "lang": "en",
+   "png": {
+    "px": [
+     2125,
+     1559
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     132.0
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 308,
+    "min_pt": 6.0,
+    "max_pt": 10.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7,
+    0.0
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D10_zh",
+   "code": "D10",
+   "lang": "zh",
+   "png": {
+    "px": [
+     2007,
+     1476
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     124.97
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 207,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#000000"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7,
+    0.0
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D11_en",
+   "code": "D11",
+   "lang": "en",
+   "png": {
+    "px": [
+     1062,
+     1062
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     89.92
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 91,
+    "min_pt": 6.0,
+    "max_pt": 8.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 5.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "stem": "D11_zh",
+   "code": "D11",
+   "lang": "zh",
+   "png": {
+    "px": [
+     944,
+     944
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     79.93
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "chars": 50,
+    "min_pt": 7.5,
+    "max_pt": 9.0,
+    "embedded_raster": 0,
+    "ok": true
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 7.0,
+   "pass": {
+    "dpi_mm": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  }
+ ]
+}

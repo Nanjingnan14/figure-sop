@@ -1,0 +1,502 @@
+{
+ "x01_sem_path_zh": {
+  "code": "x01",
+  "discipline": "心理学",
+  "template": "SEM 路径图",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 140,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#D9D9D9"
+  ],
+  "data": "data/x01_sem_path.csv（自造 46 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x01_sem_path",
+  "lang": "zh",
+  "files": [
+   "x01_sem_path_zh.png",
+   "x01_sem_path_zh.pdf"
+  ]
+ },
+ "x01_sem_path_en": {
+  "code": "x01",
+  "discipline": "心理学",
+  "template": "SEM 路径图",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 140,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#D9D9D9"
+  ],
+  "data": "data/x01_sem_path.csv（自造 46 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x01_sem_path",
+  "lang": "en",
+  "files": [
+   "x01_sem_path_en.png",
+   "x01_sem_path_en.pdf"
+  ]
+ },
+ "x02_forest_meta_zh": {
+  "code": "x02",
+  "discipline": "心理学、教育学",
+  "template": "元分析森林图（亚组＋I²）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 140,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00",
+   "#009E73"
+  ],
+  "data": "data/x02_forest_meta.csv（自造 12 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x02_forest_meta",
+  "lang": "zh",
+  "files": [
+   "x02_forest_meta_zh.png",
+   "x02_forest_meta_zh.pdf"
+  ]
+ },
+ "x02_forest_meta_en": {
+  "code": "x02",
+  "discipline": "心理学、教育学",
+  "template": "元分析森林图（亚组＋I²）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 140,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00",
+   "#009E73"
+  ],
+  "data": "data/x02_forest_meta.csv（自造 12 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x02_forest_meta",
+  "lang": "en",
+  "files": [
+   "x02_forest_meta_en.png",
+   "x02_forest_meta_en.pdf"
+  ]
+ },
+ "x03_interaction_slopes_zh": {
+  "code": "x03",
+  "discipline": "管理学、心理学",
+  "template": "调节效应交互图（简单斜率）",
+  "width_mm": {
+   "en": 90,
+   "zh": 80
+  },
+  "height_mm": 88,
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x03_interaction_slopes.csv（自造 11 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x03_interaction_slopes",
+  "lang": "zh",
+  "files": [
+   "x03_interaction_slopes_zh.png",
+   "x03_interaction_slopes_zh.pdf"
+  ]
+ },
+ "x03_interaction_slopes_en": {
+  "code": "x03",
+  "discipline": "管理学、心理学",
+  "template": "调节效应交互图（简单斜率）",
+  "width_mm": {
+   "en": 90,
+   "zh": 80
+  },
+  "height_mm": 88,
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x03_interaction_slopes.csv（自造 11 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x03_interaction_slopes",
+  "lang": "en",
+  "files": [
+   "x03_interaction_slopes_en.png",
+   "x03_interaction_slopes_en.pdf"
+  ]
+ },
+ "x04_effect_size_edu_zh": {
+  "code": "x04",
+  "discipline": "教育学",
+  "template": "效应量图（Cohen's d，按研究分层）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 150,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x04_effect_size_edu.csv（自造 15 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x04_effect_size_edu",
+  "lang": "zh",
+  "files": [
+   "x04_effect_size_edu_zh.png",
+   "x04_effect_size_edu_zh.pdf"
+  ]
+ },
+ "x04_effect_size_edu_en": {
+  "code": "x04",
+  "discipline": "教育学",
+  "template": "效应量图（Cohen's d，按研究分层）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 150,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x04_effect_size_edu.csv（自造 15 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x04_effect_size_edu",
+  "lang": "en",
+  "files": [
+   "x04_effect_size_edu_en.png",
+   "x04_effect_size_edu_en.pdf"
+  ]
+ },
+ "x05_semantic_network_zh": {
+  "code": "x05",
+  "discipline": "传播学",
+  "template": "语义共现网络图（社区＋度中心性）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 162,
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73",
+   "#882255"
+  ],
+  "data": "data/x05_network_nodes.csv（自造 60 行）＋data/x05_network_edges.csv（自造 180 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "exports": [
+   "x05_gephi_nodes.csv",
+   "x05_gephi_edges.csv"
+  ],
+  "stem": "x05_semantic_network",
+  "lang": "zh",
+  "files": [
+   "x05_semantic_network_zh.png",
+   "x05_semantic_network_zh.pdf"
+  ]
+ },
+ "x05_semantic_network_en": {
+  "code": "x05",
+  "discipline": "传播学",
+  "template": "语义共现网络图（社区＋度中心性）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 162,
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73",
+   "#882255"
+  ],
+  "data": "data/x05_network_nodes.csv（自造 60 行）＋data/x05_network_edges.csv（自造 180 行）",
+  "font_note": "en 字体命中：Arial",
+  "exports": [
+   "x05_gephi_nodes.csv",
+   "x05_gephi_edges.csv"
+  ],
+  "stem": "x05_semantic_network",
+  "lang": "en",
+  "files": [
+   "x05_semantic_network_en.png",
+   "x05_semantic_network_en.pdf"
+  ]
+ },
+ "x06_coding_tree_zh": {
+  "code": "x06",
+  "discipline": "人类学与质性研究",
+  "template": "编码树（三级范畴＋引语叶）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 130,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#D9D9D9",
+   "#FFFFFF"
+  ],
+  "data": "data/x06_coding_tree.csv（自造 30 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x06_coding_tree",
+  "lang": "zh",
+  "files": [
+   "x06_coding_tree_zh.pptx",
+   "x06_coding_tree_zh.pdf",
+   "x06_coding_tree_zh.png"
+  ]
+ },
+ "x06_coding_tree_en": {
+  "code": "x06",
+  "discipline": "人类学与质性研究",
+  "template": "编码树（三级范畴＋引语叶）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 130,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#D9D9D9",
+   "#FFFFFF"
+  ],
+  "data": "data/x06_coding_tree.csv（自造 30 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x06_coding_tree",
+  "lang": "en",
+  "files": [
+   "x06_coding_tree_en.pptx",
+   "x06_coding_tree_en.pdf",
+   "x06_coding_tree_en.png"
+  ]
+ },
+ "x07_policy_matrix_zh": {
+  "code": "x07",
+  "discipline": "法学与政策研究",
+  "template": "政策文本「主题—工具—时间」热力矩阵",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 110,
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "data": "data/x07_policy_matrix.csv（自造 36 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x07_policy_matrix",
+  "lang": "zh",
+  "files": [
+   "x07_policy_matrix_zh.png",
+   "x07_policy_matrix_zh.pdf"
+  ]
+ },
+ "x07_policy_matrix_en": {
+  "code": "x07",
+  "discipline": "法学与政策研究",
+  "template": "政策文本「主题—工具—时间」热力矩阵",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 110,
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "data": "data/x07_policy_matrix.csv（自造 36 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x07_policy_matrix",
+  "lang": "en",
+  "files": [
+   "x07_policy_matrix_en.png",
+   "x07_policy_matrix_en.pdf"
+  ]
+ },
+ "x08_population_lexis_zh": {
+  "code": "x08",
+  "discipline": "人口学",
+  "template": "人口金字塔＋Lexis 示意",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 168,
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#D9D9D9"
+  ],
+  "data": "data/x08_population_pyramid.csv（自造 72 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x08_population_lexis",
+  "lang": "zh",
+  "files": [
+   "x08_population_lexis_zh.png",
+   "x08_population_lexis_zh.pdf"
+  ]
+ },
+ "x08_population_lexis_en": {
+  "code": "x08",
+  "discipline": "人口学",
+  "template": "人口金字塔＋Lexis 示意",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 168,
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#D9D9D9"
+  ],
+  "data": "data/x08_population_pyramid.csv（自造 72 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x08_population_lexis",
+  "lang": "en",
+  "files": [
+   "x08_population_lexis_en.png",
+   "x08_population_lexis_en.pdf"
+  ]
+ },
+ "x09_rdd_zh": {
+  "code": "x09",
+  "discipline": "经济学",
+  "template": "RD 断点图",
+  "width_mm": {
+   "en": 90,
+   "zh": 80
+  },
+  "height_mm": 98,
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x09_rdd.csv（自造 180 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x09_rdd",
+  "lang": "zh",
+  "files": [
+   "x09_rdd_zh.png",
+   "x09_rdd_zh.pdf"
+  ]
+ },
+ "x09_rdd_en": {
+  "code": "x09",
+  "discipline": "经济学",
+  "template": "RD 断点图",
+  "width_mm": {
+   "en": 90,
+   "zh": 80
+  },
+  "height_mm": 98,
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#0072B2",
+   "#E69F00"
+  ],
+  "data": "data/x09_rdd.csv（自造 180 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x09_rdd",
+  "lang": "en",
+  "files": [
+   "x09_rdd_en.png",
+   "x09_rdd_en.pdf"
+  ]
+ },
+ "x10_qca_config_zh": {
+  "code": "x10",
+  "discipline": "管理学",
+  "template": "QCA 组态图（实心／空心符号矩阵）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 130,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#D9D9D9",
+   "#FFFFFF"
+  ],
+  "data": "data/x10_qca_config.csv（自造 42 行）",
+  "font_note": "zh 字体命中：Microsoft YaHei",
+  "stem": "x10_qca_config",
+  "lang": "zh",
+  "files": [
+   "x10_qca_config_zh.pptx",
+   "x10_qca_config_zh.pdf",
+   "x10_qca_config_zh.png"
+  ]
+ },
+ "x10_qca_config_en": {
+  "code": "x10",
+  "discipline": "管理学",
+  "template": "QCA 组态图（实心／空心符号矩阵）",
+  "width_mm": {
+   "en": 180,
+   "zh": 170
+  },
+  "height_mm": 130,
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#D9D9D9",
+   "#FFFFFF"
+  ],
+  "data": "data/x10_qca_config.csv（自造 42 行）",
+  "font_note": "en 字体命中：Arial",
+  "stem": "x10_qca_config",
+  "lang": "en",
+  "files": [
+   "x10_qca_config_en.pptx",
+   "x10_qca_config_en.pdf",
+   "x10_qca_config_en.png"
+  ]
+ }
+}

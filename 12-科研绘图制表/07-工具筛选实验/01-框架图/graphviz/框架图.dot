@@ -1,0 +1,24 @@
+digraph framework {
+  graph [size="6.69,3.33!", splines=line, nodesep=0.90, ranksep=0.55, pad=0.18, fontname="Arial", bgcolor="white", margin=0];
+  node  [shape=box, style="filled", fillcolor="white", color="black", penwidth=1.0, fontname="Arial", fontsize=9, margin="0.06,0.035"];
+  edge  [color="#2E75B6", penwidth=1.0, arrowsize=0.55, color="#2E75B6"];
+
+  subgraph cluster_frame {
+    color="black"; penwidth=1.2; style="solid"; label=""; margin=6;
+    swd  [label="Social Welfare\nDepartment", width=0.95, height=0.38];
+    eb   [label="Education\nBureau", width=0.85, height=0.38];
+    jo   [label="Joint Office for Kindergartens\nand Child Care Centres", width=1.90, height=0.52];
+    sccc [label="Standalone Child\nCare Centres", width=1.15, height=0.45];
+    kccc [label="Kindergarten-cum-Child\nCare Centres", width=1.90, height=0.52];
+    kg   [label="Kindergartens", width=0.85, height=0.38];
+
+    { rank=same; swd; eb; swd -> eb [style=invis]; }
+    { rank=same; sccc; kccc; kg; sccc -> kccc -> kg [style=invis]; }
+
+    swd -> jo;
+    eb -> jo;
+    swd -> sccc;
+    jo -> kccc;
+    eb -> kg;
+  }
+}

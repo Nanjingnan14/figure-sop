@@ -1,0 +1,255 @@
+[
+ {
+  "id": "T01",
+  "boxes": 15,
+  "lines": 18,
+  "blank": 0.589,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T02",
+  "boxes": 18,
+  "lines": 8,
+  "blank": 0.367,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T03",
+  "boxes": 14,
+  "lines": 8,
+  "blank": 0.437,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T04",
+  "boxes": 9,
+  "lines": 13,
+  "blank": 0.487,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T05",
+  "boxes": 15,
+  "lines": 12,
+  "blank": 0.564,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T06",
+  "boxes": 17,
+  "lines": 15,
+  "blank": 0.472,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T07",
+  "boxes": 12,
+  "lines": 6,
+  "blank": 0.572,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T08",
+  "boxes": 10,
+  "lines": 12,
+  "blank": 0.503,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T09",
+  "boxes": 11,
+  "lines": 22,
+  "blank": 0.623,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T10",
+  "boxes": 5,
+  "lines": 14,
+  "blank": 0.727,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T11",
+  "boxes": 15,
+  "lines": 17,
+  "blank": 0.615,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T12",
+  "boxes": 8,
+  "lines": 7,
+  "blank": 0.389,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 30.4,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T13",
+  "boxes": 5,
+  "lines": 2,
+  "blank": 0.527,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "T14",
+  "boxes": 5,
+  "lines": 12,
+  "blank": 0.745,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P1",
+  "boxes": 16,
+  "lines": 12,
+  "blank": 0.502,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 35.1,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P2",
+  "boxes": 8,
+  "lines": 15,
+  "blank": 0.71,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P3",
+  "boxes": 7,
+  "lines": 10,
+  "blank": 0.66,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P4",
+  "boxes": 17,
+  "lines": 4,
+  "blank": 0.738,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P5",
+  "boxes": 13,
+  "lines": 6,
+  "blank": 0.54,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P6",
+  "boxes": 7,
+  "lines": 7,
+  "blank": 0.519,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P7",
+  "boxes": 14,
+  "lines": 0,
+  "blank": 0.498,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 34.5,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P8",
+  "boxes": 16,
+  "lines": 0,
+  "blank": 0.484,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ },
+ {
+  "id": "P9",
+  "boxes": 14,
+  "lines": 36,
+  "blank": 0.571,
+  "fill": [
+   "D9D9D9"
+  ],
+  "gray": 38.0,
+  "mode": "填充 vs 无填充"
+ }
+]

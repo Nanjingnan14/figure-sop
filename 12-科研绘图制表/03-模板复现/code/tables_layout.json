@@ -1,0 +1,4790 @@
+{
+ "EN-16_Burchardt_2025_reframing-LTC_p007_表1": {
+  "kind": "卡片表",
+  "h": 211,
+  "v": 7,
+  "fill": 0.212,
+  "x0": 9,
+  "y0": 0,
+  "x1": 630,
+  "y1": 527,
+  "img": [
+   973,
+   817
+  ]
+ },
+ "EN-16_Burchardt_2025_reframing-LTC_p013_表2": {
+  "kind": "卡片表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.915,
+  "x0": 11,
+  "y0": 0,
+  "x1": 629,
+  "y1": 345,
+  "img": [
+   976,
+   541
+  ]
+ },
+ "EN-21_Courtin_2014_carer-policies-EU_p029_表1": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.096,
+  "x0": 41,
+  "y0": 0,
+  "x1": 598,
+  "y1": 224,
+  "img": [
+   2096,
+   738
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p161_表3-1": {
+  "kind": "卡片表",
+  "h": 21,
+  "v": 0,
+  "fill": 0.824,
+  "x0": 8,
+  "y0": 8,
+  "x1": 631,
+  "y1": 600,
+  "img": [
+   1364,
+   1281
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p167_表3-2": {
+  "kind": "卡片表",
+  "h": 118,
+  "v": 1,
+  "fill": 0.506,
+  "x0": 7,
+  "y0": 8,
+  "x1": 632,
+  "y1": 270,
+  "img": [
+   1368,
+   610
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p222_表4-1": {
+  "kind": "卡片表",
+  "h": 54,
+  "v": 0,
+  "fill": 0.362,
+  "x0": 6,
+  "y0": 7,
+  "x1": 639,
+  "y1": 405,
+  "img": [
+   1442,
+   917
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p230_表4-2": {
+  "kind": "卡片表",
+  "h": 36,
+  "v": 0,
+  "fill": 0.693,
+  "x0": 7,
+  "y0": 8,
+  "x1": 632,
+  "y1": 161,
+  "img": [
+   1367,
+   378
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p232_表4-3": {
+  "kind": "卡片表",
+  "h": 52,
+  "v": 0,
+  "fill": 0.679,
+  "x0": 7,
+  "y0": 8,
+  "x1": 632,
+  "y1": 204,
+  "img": [
+   1367,
+   464
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p237_表4-4": {
+  "kind": "卡片表",
+  "h": 48,
+  "v": 0,
+  "fill": 0.467,
+  "x0": 0,
+  "y0": 7,
+  "x1": 632,
+  "y1": 268,
+  "img": [
+   1443,
+   607
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p305_表5-1": {
+  "kind": "卡片表",
+  "h": 39,
+  "v": 0,
+  "fill": 0.605,
+  "x0": 0,
+  "y0": 8,
+  "x1": 632,
+  "y1": 404,
+  "img": [
+   1443,
+   915
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p306_表5-2": {
+  "kind": "卡片表",
+  "h": 93,
+  "v": 0,
+  "fill": 0.524,
+  "x0": 6,
+  "y0": 7,
+  "x1": 639,
+  "y1": 447,
+  "img": [
+   1442,
+   1011
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p306_表5-1": {
+  "kind": "卡片表",
+  "h": 102,
+  "v": 0,
+  "fill": 0.633,
+  "x0": 7,
+  "y0": 8,
+  "x1": 631,
+  "y1": 348,
+  "img": [
+   1366,
+   750
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p313_表5-3": {
+  "kind": "卡片表",
+  "h": 49,
+  "v": 0,
+  "fill": 0.486,
+  "x0": 0,
+  "y0": 8,
+  "x1": 632,
+  "y1": 417,
+  "img": [
+   1442,
+   942
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p314_表5-4": {
+  "kind": "卡片表",
+  "h": 68,
+  "v": 0,
+  "fill": 0.551,
+  "x0": 6,
+  "y0": 7,
+  "x1": 639,
+  "y1": 416,
+  "img": [
+   1442,
+   941
+  ]
+ },
+ "EN-30_ILO_2018_care-work-and-care-jobs_p317_表5-5": {
+  "kind": "卡片表",
+  "h": 41,
+  "v": 0,
+  "fill": 0.418,
+  "x0": 0,
+  "y0": 7,
+  "x1": 632,
+  "y1": 285,
+  "img": [
+   1443,
+   647
+  ]
+ },
+ "家庭照护为何错位_长护险政策学习的多源流分析_p006_表1": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.091,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 407,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "家庭照护为何错位_长护险政策学习的多源流分析_p009_表2": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.095,
+  "x0": 60,
+  "y0": 0,
+  "x1": 580,
+  "y1": 413,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p007_表1": {
+  "kind": "卡片表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.866,
+  "x0": 10,
+  "y0": 5,
+  "x1": 630,
+  "y1": 418,
+  "img": [
+   974,
+   652
+  ]
+ },
+ "HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p008_表2": {
+  "kind": "卡片表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.902,
+  "x0": 11,
+  "y0": 5,
+  "x1": 629,
+  "y1": 468,
+  "img": [
+   976,
+   730
+  ]
+ },
+ "HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p009_表3": {
+  "kind": "卡片表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.881,
+  "x0": 10,
+  "y0": 5,
+  "x1": 630,
+  "y1": 580,
+  "img": [
+   974,
+   898
+  ]
+ },
+ "HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p002_表1": {
+  "kind": "全线表",
+  "h": 2,
+  "v": 4,
+  "fill": 0.096,
+  "x0": 16,
+  "y0": 0,
+  "x1": 428,
+  "y1": 639,
+  "img": [
+   708,
+   1005
+  ]
+ },
+ "HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p002_表2": {
+  "kind": "全线表",
+  "h": 3,
+  "v": 4,
+  "fill": 0.092,
+  "x0": 16,
+  "y0": 0,
+  "x1": 428,
+  "y1": 639,
+  "img": [
+   708,
+   1005
+  ]
+ },
+ "HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p003_表3": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.117,
+  "x0": 44,
+  "y0": 0,
+  "x1": 596,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-E-03_Capacity_building_for_dementia_care_in_community_car_p004_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.079,
+  "x0": 44,
+  "y0": 0,
+  "x1": 596,
+  "y1": 389,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-03_Capacity_building_for_dementia_care_in_community_car_p005_表2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 44,
+  "y0": 0,
+  "x1": 595,
+  "y1": 372,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-03_Capacity_building_for_dementia_care_in_community_car_p007_表3": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.065,
+  "x0": 44,
+  "y0": 0,
+  "x1": 591,
+  "y1": 381,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-03_Capacity_building_for_dementia_care_in_community_car_p008_表4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 44,
+  "y0": 0,
+  "x1": 593,
+  "y1": 389,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-04_JC_Stand-by-U_in-home_respite_service_model_-_study__p007_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.097,
+  "x0": 44,
+  "y0": 0,
+  "x1": 596,
+  "y1": 391,
+  "img": [
+   1549,
+   950
+  ]
+ },
+ "HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p005_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.083,
+  "x0": 44,
+  "y0": 0,
+  "x1": 593,
+  "y1": 159,
+  "img": [
+   1549,
+   554
+  ]
+ },
+ "HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p006_表3": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 44,
+  "y0": 4,
+  "x1": 595,
+  "y1": 389,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p006_表2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 44,
+  "y0": 6,
+  "x1": 590,
+  "y1": 385,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p010_表4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 44,
+  "y0": 6,
+  "x1": 593,
+  "y1": 388,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p011_表4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 44,
+  "y0": 0,
+  "x1": 593,
+  "y1": 388,
+  "img": [
+   1549,
+   946
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p026_表2-1": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.088,
+  "x0": 43,
+  "y0": 0,
+  "x1": 596,
+  "y1": 380,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p033_表2-2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 43,
+  "y0": 0,
+  "x1": 596,
+  "y1": 412,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p035_表2-4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.119,
+  "x0": 11,
+  "y0": 16,
+  "x1": 615,
+  "y1": 380,
+  "img": [
+   1158,
+   719
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p037_表2-5": {
+  "kind": "卡片表",
+  "h": 1,
+  "v": 4,
+  "fill": 0.441,
+  "x0": 7,
+  "y0": 0,
+  "x1": 632,
+  "y1": 199,
+  "img": [
+   1395,
+   436
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p040_表2-6": {
+  "kind": "卡片表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.148,
+  "x0": 27,
+  "y0": 0,
+  "x1": 612,
+  "y1": 203,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p046_表2-7": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.065,
+  "x0": 26,
+  "y0": 12,
+  "x1": 582,
+  "y1": 202,
+  "img": [
+   2234,
+   717
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p052_表2-8": {
+  "kind": "卡片表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.162,
+  "x0": 13,
+  "y0": 0,
+  "x1": 610,
+  "y1": 204,
+  "img": [
+   2234,
+   717
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p058_表3-1": {
+  "kind": "卡片表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.148,
+  "x0": 1,
+  "y0": 0,
+  "x1": 638,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p060_表3-2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 37,
+  "y0": 0,
+  "x1": 595,
+  "y1": 403,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p065_表3-3": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.089,
+  "x0": 43,
+  "y0": 0,
+  "x1": 595,
+  "y1": 386,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p073_表4-1": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.06,
+  "x0": 43,
+  "y0": 0,
+  "x1": 602,
+  "y1": 328,
+  "img": [
+   1549,
+   940
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p075_表4-2": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.089,
+  "x0": 37,
+  "y0": 0,
+  "x1": 602,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p088_表6-1": {
+  "kind": "卡片表",
+  "h": 5,
+  "v": 3,
+  "fill": 0.197,
+  "x0": 6,
+  "y0": 6,
+  "x1": 633,
+  "y1": 593,
+  "img": [
+   1360,
+   1264
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p139_表7-1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.033,
+  "x0": 36,
+  "y0": 0,
+  "x1": 622,
+  "y1": 396,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p148_表9-1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.073,
+  "x0": 30,
+  "y0": 0,
+  "x1": 601,
+  "y1": 202,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p149_表9-3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.013,
+  "x0": 37,
+  "y0": 0,
+  "x1": 602,
+  "y1": 397,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p160_表9-10": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.04,
+  "x0": 37,
+  "y0": 0,
+  "x1": 637,
+  "y1": 386,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p162_表9-11": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 7,
+  "y0": 0,
+  "x1": 511,
+  "y1": 639,
+  "img": [
+   1024,
+   1262
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p163_表9-12": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 6,
+  "y0": 0,
+  "x1": 503,
+  "y1": 639,
+  "img": [
+   1009,
+   1262
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p164_表9-13": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.049,
+  "x0": 6,
+  "y0": 0,
+  "x1": 508,
+  "y1": 639,
+  "img": [
+   1019,
+   1262
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p165_表9-14": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.074,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p166_表9-15": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.078,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 201,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p167_表9-16": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.079,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p169_表9-17": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.096,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p170_表9-18": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.096,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p171_表9-19": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.097,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p173_表9-20": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.09,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p174_表9-21": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.093,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p175_表9-22": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.1,
+  "x0": 29,
+  "y0": 0,
+  "x1": 604,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p176_表9-23": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 35,
+  "y0": 0,
+  "x1": 621,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p176_表9-24": {
+  "kind": "全线表",
+  "h": 3,
+  "v": 4,
+  "fill": 0.035,
+  "x0": 35,
+  "y0": 0,
+  "x1": 621,
+  "y1": 263,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p181_表11-1": {
+  "kind": "卡片表",
+  "h": 46,
+  "v": 112,
+  "fill": 0.639,
+  "x0": 5,
+  "y0": 5,
+  "x1": 634,
+  "y1": 316,
+  "img": [
+   1836,
+   911
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p182_表11-2": {
+  "kind": "全线表",
+  "h": 606,
+  "v": 273,
+  "fill": 0.117,
+  "x0": 12,
+  "y0": 10,
+  "x1": 354,
+  "y1": 627,
+  "img": [
+   450,
+   811
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p188_表14-2": {
+  "kind": "全线表",
+  "h": 0,
+  "v": 2,
+  "fill": 0.04,
+  "x0": 44,
+  "y0": 0,
+  "x1": 595,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p189_表14-5": {
+  "kind": "卡片表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.133,
+  "x0": 37,
+  "y0": 0,
+  "x1": 601,
+  "y1": 351,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-01b_The_evolution_of_early_childhood_education_policy_i_p010_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.102,
+  "x0": 114,
+  "y0": 0,
+  "x1": 527,
+  "y1": 391,
+  "img": [
+   1549,
+   949
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p031_表5": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.088,
+  "x0": 44,
+  "y0": 0,
+  "x1": 595,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p038_表10": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.073,
+  "x0": 53,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p039_表11": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.041,
+  "x0": 54,
+  "y0": 0,
+  "x1": 563,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p041_表11": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 54,
+  "y0": 0,
+  "x1": 571,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p042_表11": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.043,
+  "x0": 54,
+  "y0": 0,
+  "x1": 571,
+  "y1": 392,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p044_表12": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.024,
+  "x0": 53,
+  "y0": 0,
+  "x1": 585,
+  "y1": 352,
+  "img": [
+   1549,
+   995
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p047_表13": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.036,
+  "x0": 54,
+  "y0": 0,
+  "x1": 585,
+  "y1": 217,
+  "img": [
+   1549,
+   668
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p049_表15": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.028,
+  "x0": 26,
+  "y0": 0,
+  "x1": 611,
+  "y1": 193,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p049_表14": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.031,
+  "x0": 26,
+  "y0": 0,
+  "x1": 613,
+  "y1": 193,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p054_表15": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 26,
+  "y0": 0,
+  "x1": 613,
+  "y1": 193,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p058_表16": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.031,
+  "x0": 26,
+  "y0": 0,
+  "x1": 613,
+  "y1": 193,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p062_表17": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 26,
+  "y0": 0,
+  "x1": 613,
+  "y1": 193,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p068_表18": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.073,
+  "x0": 21,
+  "y0": 0,
+  "x1": 618,
+  "y1": 204,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p072_表19": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.093,
+  "x0": 26,
+  "y0": 0,
+  "x1": 613,
+  "y1": 203,
+  "img": [
+   2234,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p087_表20": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.027,
+  "x0": 75,
+  "y0": 0,
+  "x1": 543,
+  "y1": 207,
+  "img": [
+   1549,
+   608
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p090_表22": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.093,
+  "x0": 67,
+  "y0": 0,
+  "x1": 570,
+  "y1": 332,
+  "img": [
+   1549,
+   981
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表25": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.064,
+  "x0": 68,
+  "y0": 0,
+  "x1": 573,
+  "y1": 410,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表26": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.074,
+  "x0": 66,
+  "y0": 0,
+  "x1": 574,
+  "y1": 406,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表27": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.077,
+  "x0": 66,
+  "y0": 0,
+  "x1": 574,
+  "y1": 218,
+  "img": [
+   1549,
+   706
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p093_表28": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.073,
+  "x0": 69,
+  "y0": 0,
+  "x1": 570,
+  "y1": 306,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p094_表29": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.086,
+  "x0": 68,
+  "y0": 0,
+  "x1": 575,
+  "y1": 380,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p094_表30": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 68,
+  "y0": 0,
+  "x1": 579,
+  "y1": 362,
+  "img": [
+   1549,
+   988
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表31": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.07,
+  "x0": 68,
+  "y0": 0,
+  "x1": 577,
+  "y1": 408,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表32": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.076,
+  "x0": 68,
+  "y0": 0,
+  "x1": 575,
+  "y1": 398,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表33": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.076,
+  "x0": 68,
+  "y0": 0,
+  "x1": 572,
+  "y1": 118,
+  "img": [
+   1549,
+   393
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p100_表34": {
+  "kind": "全线表",
+  "h": 5,
+  "v": 9,
+  "fill": 0.051,
+  "x0": 14,
+  "y0": 0,
+  "x1": 639,
+  "y1": 424,
+  "img": [
+   1079,
+   718
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p116_表35": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.029,
+  "x0": 68,
+  "y0": 0,
+  "x1": 542,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p119_表36": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.066,
+  "x0": 68,
+  "y0": 0,
+  "x1": 572,
+  "y1": 407,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p120_表37": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.068,
+  "x0": 62,
+  "y0": 0,
+  "x1": 577,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p121_表38": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.077,
+  "x0": 68,
+  "y0": 0,
+  "x1": 572,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p122_表39": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 62,
+  "y0": 0,
+  "x1": 577,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p124_表40": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 68,
+  "y0": 0,
+  "x1": 573,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p125_表41": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.09,
+  "x0": 69,
+  "y0": 0,
+  "x1": 580,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p126_表43": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 62,
+  "y0": 0,
+  "x1": 572,
+  "y1": 228,
+  "img": [
+   1549,
+   720
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p127_表44": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.086,
+  "x0": 68,
+  "y0": 0,
+  "x1": 571,
+  "y1": 411,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p135_表45": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.079,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 373,
+  "img": [
+   1596,
+   947
+  ]
+ },
+ "HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p137_表47": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.098,
+  "x0": 62,
+  "y0": 0,
+  "x1": 570,
+  "y1": 283,
+  "img": [
+   1596,
+   867
+  ]
+ },
+ "HK-C-04b_Evaluative_Study_on_Tier_1_Support_Services_-_Final_p004_表1": {
+  "kind": "全线表",
+  "h": 1,
+  "v": 4,
+  "fill": 0.065,
+  "x0": 61,
+  "y0": 0,
+  "x1": 554,
+  "y1": 146,
+  "img": [
+   1549,
+   815
+  ]
+ },
+ "HK-C-04b_Evaluative_Study_on_Tier_1_Support_Services_-_Final_p053_表32": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.083,
+  "x0": 54,
+  "y0": 0,
+  "x1": 580,
+  "y1": 402,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p003_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.074,
+  "x0": 20,
+  "y0": 0,
+  "x1": 397,
+  "y1": 639,
+  "img": [
+   741,
+   949
+  ]
+ },
+ "HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表2": {
+  "kind": "卡片表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.155,
+  "x0": 13,
+  "y0": 21,
+  "x1": 625,
+  "y1": 431,
+  "img": [
+   714,
+   483
+  ]
+ },
+ "HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.068,
+  "x0": 20,
+  "y0": 0,
+  "x1": 565,
+  "y1": 592,
+  "img": [
+   741,
+   830
+  ]
+ },
+ "HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.08,
+  "x0": 0,
+  "y0": 0,
+  "x1": 612,
+  "y1": 478,
+  "img": [
+   741,
+   613
+  ]
+ },
+ "HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p005_表5": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.114,
+  "x0": 28,
+  "y0": 0,
+  "x1": 612,
+  "y1": 391,
+  "img": [
+   1549,
+   949
+  ]
+ },
+ "HK-R-10_Woo_et_al_2024_Implementing_Aging_in_Place_in_Hong_K_p004_表1": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 169,
+  "y0": 0,
+  "x1": 619,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p006_表1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.069,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p007_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.073,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 408,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p008_表2": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.065,
+  "x0": 20,
+  "y0": 0,
+  "x1": 620,
+  "y1": 408,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p008_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.083,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 394,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p009_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.082,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 407,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p010_表4": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 20,
+  "y0": 0,
+  "x1": 620,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p010_表5": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.102,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 177,
+  "img": [
+   1549,
+   607
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p011_表5": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.076,
+  "x0": 20,
+  "y0": 0,
+  "x1": 621,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p011_表6": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 262,
+  "img": [
+   1549,
+   957
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p012_表6": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p013_表7": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.078,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p005_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.033,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 268,
+  "img": [
+   1549,
+   890
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p006_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.046,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 412,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p007_表1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.07,
+  "x0": 20,
+  "y0": 0,
+  "x1": 619,
+  "y1": 413,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p008_表2": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.07,
+  "x0": 20,
+  "y0": 0,
+  "x1": 620,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p008_表3": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.087,
+  "x0": 20,
+  "y0": 0,
+  "x1": 621,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p009_表4": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.072,
+  "x0": 20,
+  "y0": 0,
+  "x1": 621,
+  "y1": 412,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p349_表1-1": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.055,
+  "x0": 108,
+  "y0": 0,
+  "x1": 581,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p350_表1-2": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 107,
+  "y0": 0,
+  "x1": 580,
+  "y1": 401,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p350_表1-3": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.061,
+  "x0": 109,
+  "y0": 0,
+  "x1": 578,
+  "y1": 116,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p351_表1-4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.051,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 275,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p352_表1-5": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 389,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p353_表1-6": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p353_表1-7": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 407,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p354_表1-8": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 365,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p355_表1-9": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 307,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p356_表1-10": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 384,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p356_表1-11": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.036,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 323,
+  "img": [
+   1549,
+   968
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p357_表1-12": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.069,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 373,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p358_表1-13": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 360,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p360_表1-16": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p361_表1-17": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 407,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p362_表1-18": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.053,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 405,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p362_表1-19": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 170,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p363_表1-20": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 391,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p363_表1-21": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 171,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p364_表1-22": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.053,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p364_表1-23": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 228,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p365_表2-1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p365_表2-2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.064,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 329,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p366_表2-3": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 378,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p366_表2-4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.041,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 213,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p367_表2-5": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 392,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p367_表2-6": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.051,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 213,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p368_表2-7": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 362,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p368_表2-8": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 197,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p369_表2-9": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.043,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 392,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p369_表2-10": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 213,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-11": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-12": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.041,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 373,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-13": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.026,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 288,
+  "img": [
+   1549,
+   881
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p371_表2-14": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.058,
+  "x0": 105,
+  "y0": 0,
+  "x1": 582,
+  "y1": 303,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p371_表2-15": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 105,
+  "y0": 0,
+  "x1": 582,
+  "y1": 141,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p372_表2-16": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.063,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 382,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p372_表2-17": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.068,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 141,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p373_表2-18": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p373_表2-19": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 213,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p374_表2-20": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.058,
+  "x0": 107,
+  "y0": 0,
+  "x1": 580,
+  "y1": 395,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p374_表2-21": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.066,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 155,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p375_表2-22": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 0,
+  "y0": 0,
+  "x1": 309,
+  "y1": 639,
+  "img": [
+   488,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p375_表2-23": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.064,
+  "x0": 0,
+  "y0": 0,
+  "x1": 309,
+  "y1": 263,
+  "img": [
+   488,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-24": {
+  "kind": "横线表",
+  "h": 7,
+  "v": 0,
+  "fill": 0.051,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-25": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.043,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 370,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-26": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.021,
+  "x0": 109,
+  "y0": 0,
+  "x1": 579,
+  "y1": 390,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p377_表2-27": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p378_表2-28": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 345,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p379_表4-1": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p379_表4-2": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.055,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 236,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p380_表4-3": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.035,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p382_表5-1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.046,
+  "x0": 10,
+  "y0": 21,
+  "x1": 269,
+  "y1": 639,
+  "img": [
+   425,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p383_表5-2": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 370,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p384_表5-3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 321,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p385_表5-4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 350,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p386_表5-5": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 102,
+  "y0": 0,
+  "x1": 585,
+  "y1": 321,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p387_表5-6": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.034,
+  "x0": 112,
+  "y0": 0,
+  "x1": 575,
+  "y1": 406,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p388_表7-1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.039,
+  "x0": 109,
+  "y0": 0,
+  "x1": 567,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p389_表7-2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 128,
+  "y0": 0,
+  "x1": 580,
+  "y1": 363,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p389_表7-3": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 128,
+  "y0": 0,
+  "x1": 571,
+  "y1": 134,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p390_表7-4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.033,
+  "x0": 109,
+  "y0": 0,
+  "x1": 574,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p391_表7-5": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.031,
+  "x0": 109,
+  "y0": 0,
+  "x1": 569,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p392_表7-6": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.046,
+  "x0": 109,
+  "y0": 17,
+  "x1": 569,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p393_表7-7": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 109,
+  "y0": 0,
+  "x1": 569,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p394_表7-8": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.049,
+  "x0": 115,
+  "y0": 0,
+  "x1": 556,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-9": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 119,
+  "y0": 0,
+  "x1": 573,
+  "y1": 403,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-10": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 118,
+  "y0": 0,
+  "x1": 574,
+  "y1": 407,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-11": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.024,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 262,
+  "img": [
+   1549,
+   819
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-12": {
+  "kind": "横线表",
+  "h": 7,
+  "v": 0,
+  "fill": 0.019,
+  "x0": 15,
+  "y0": 21,
+  "x1": 324,
+  "y1": 637,
+  "img": [
+   511,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-13": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.022,
+  "x0": 15,
+  "y0": 21,
+  "x1": 324,
+  "y1": 543,
+  "img": [
+   511,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-14": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.015,
+  "x0": 15,
+  "y0": 0,
+  "x1": 324,
+  "y1": 224,
+  "img": [
+   511,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p397_表7-15": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 109,
+  "y0": 0,
+  "x1": 561,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p398_表7-16": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.04,
+  "x0": 109,
+  "y0": 18,
+  "x1": 569,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p399_表7-17": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.043,
+  "x0": 109,
+  "y0": 18,
+  "x1": 573,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p400_表7-18": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.04,
+  "x0": 15,
+  "y0": 0,
+  "x1": 362,
+  "y1": 517,
+  "img": [
+   572,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p401_表7-19": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.032,
+  "x0": 15,
+  "y0": 21,
+  "x1": 342,
+  "y1": 631,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p401_表7-20": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 15,
+  "y0": 21,
+  "x1": 342,
+  "y1": 533,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p402_表7-21": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.036,
+  "x0": 109,
+  "y0": 18,
+  "x1": 548,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-22": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.053,
+  "x0": 115,
+  "y0": 0,
+  "x1": 575,
+  "y1": 378,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-23": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 115,
+  "y0": 1,
+  "x1": 575,
+  "y1": 407,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-24": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.033,
+  "x0": 133,
+  "y0": 1,
+  "x1": 570,
+  "y1": 307,
+  "img": [
+   1549,
+   928
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p404_表7-25": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p404_表7-26": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.026,
+  "x0": 129,
+  "y0": 20,
+  "x1": 575,
+  "y1": 372,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-27": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.021,
+  "x0": 11,
+  "y0": 0,
+  "x1": 312,
+  "y1": 588,
+  "img": [
+   492,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-28": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.021,
+  "x0": 11,
+  "y0": 44,
+  "x1": 312,
+  "y1": 593,
+  "img": [
+   492,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-29": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.014,
+  "x0": 12,
+  "y0": 0,
+  "x1": 347,
+  "y1": 302,
+  "img": [
+   492,
+   904
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-30": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.041,
+  "x0": 127,
+  "y0": 0,
+  "x1": 575,
+  "y1": 363,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-31": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 109,
+  "y0": 0,
+  "x1": 575,
+  "y1": 404,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-32": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.049,
+  "x0": 109,
+  "y0": 0,
+  "x1": 575,
+  "y1": 315,
+  "img": [
+   1549,
+   947
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p407_表7-33": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.046,
+  "x0": 109,
+  "y0": 0,
+  "x1": 573,
+  "y1": 404,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p409_表7-35": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 109,
+  "y0": 0,
+  "x1": 575,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p409_表7-36": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.038,
+  "x0": 109,
+  "y0": 0,
+  "x1": 573,
+  "y1": 408,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p410_表7-37": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.037,
+  "x0": 109,
+  "y0": 0,
+  "x1": 561,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p411_表7-38": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.056,
+  "x0": 111,
+  "y0": 0,
+  "x1": 574,
+  "y1": 411,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p412_表7-39": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.038,
+  "x0": 109,
+  "y0": 18,
+  "x1": 569,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p413_表7-40": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.037,
+  "x0": 109,
+  "y0": 18,
+  "x1": 569,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p414_表7-41": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.096,
+  "x0": 109,
+  "y0": 16,
+  "x1": 580,
+  "y1": 307,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p415_表7-42": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.096,
+  "x0": 108,
+  "y0": 16,
+  "x1": 579,
+  "y1": 307,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p416_表8-1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.065,
+  "x0": 108,
+  "y0": 19,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p416_表8-2": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.055,
+  "x0": 108,
+  "y0": 0,
+  "x1": 580,
+  "y1": 373,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p417_表8-3": {
+  "kind": "横线表",
+  "h": 8,
+  "v": 0,
+  "fill": 0.04,
+  "x0": 13,
+  "y0": 0,
+  "x1": 342,
+  "y1": 639,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p417_表8-4": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.043,
+  "x0": 15,
+  "y0": 53,
+  "x1": 342,
+  "y1": 551,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-5": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 108,
+  "y0": 1,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-6": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.049,
+  "x0": 109,
+  "y0": 20,
+  "x1": 566,
+  "y1": 388,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-7": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 109,
+  "y0": 0,
+  "x1": 566,
+  "y1": 187,
+  "img": [
+   1549,
+   637
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p419_表8-8": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.037,
+  "x0": 15,
+  "y0": 53,
+  "x1": 342,
+  "y1": 639,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p419_表8-9": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.04,
+  "x0": 15,
+  "y0": 0,
+  "x1": 342,
+  "y1": 496,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p420_表8-10": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.055,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p420_表8-11": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.053,
+  "x0": 108,
+  "y0": 19,
+  "x1": 579,
+  "y1": 388,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p421_表8-12": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.055,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p421_表8-13": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 107,
+  "y0": 0,
+  "x1": 580,
+  "y1": 388,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p422_表8-14": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p422_表8-15": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 388,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p423_表8-16": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.022,
+  "x0": 17,
+  "y0": 0,
+  "x1": 351,
+  "y1": 578,
+  "img": [
+   553,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p424_表8-17": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.022,
+  "x0": 11,
+  "y0": 0,
+  "x1": 361,
+  "y1": 573,
+  "img": [
+   570,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p424_表8-18": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.021,
+  "x0": 12,
+  "y0": 0,
+  "x1": 410,
+  "y1": 324,
+  "img": [
+   570,
+   886
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p425_表8-19": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.037,
+  "x0": 15,
+  "y0": 53,
+  "x1": 342,
+  "y1": 581,
+  "img": [
+   539,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p427_表9-3": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.053,
+  "x0": 108,
+  "y0": 0,
+  "x1": 579,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p433_表9-14": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 105,
+  "y0": 20,
+  "x1": 582,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p433_表9-15": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.034,
+  "x0": 105,
+  "y0": 0,
+  "x1": 582,
+  "y1": 244,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p434_表9-16": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.042,
+  "x0": 105,
+  "y0": 20,
+  "x1": 582,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p434_表9-17": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.034,
+  "x0": 105,
+  "y0": 0,
+  "x1": 582,
+  "y1": 244,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p435_表9-18": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.06,
+  "x0": 109,
+  "y0": 0,
+  "x1": 566,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p435_表9-19": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.03,
+  "x0": 105,
+  "y0": 0,
+  "x1": 582,
+  "y1": 243,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p436_表9-20": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.058,
+  "x0": 109,
+  "y0": 0,
+  "x1": 555,
+  "y1": 239,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-24_Ho_Chan_2025_Enhancing_Mental_Health_Services_in_RCH_p009_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 45,
+  "y0": 0,
+  "x1": 595,
+  "y1": 394,
+  "img": [
+   1550,
+   965
+  ]
+ },
+ "HK-R-30_Chen_et_al_2022_Stress_in_Balancing_Work_and_Family__p007_表2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.044,
+  "x0": 11,
+  "y0": 0,
+  "x1": 632,
+  "y1": 295,
+  "img": [
+   1482,
+   703
+  ]
+ },
+ "HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p005_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.065,
+  "x0": 20,
+  "y0": 0,
+  "x1": 621,
+  "y1": 402,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p010_表3": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.089,
+  "x0": 170,
+  "y0": 0,
+  "x1": 620,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p011_表4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.08,
+  "x0": 20,
+  "y0": 0,
+  "x1": 620,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p011_表5": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 20,
+  "y0": 0,
+  "x1": 620,
+  "y1": 294,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p012_表6": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.082,
+  "x0": 20,
+  "y0": 0,
+  "x1": 621,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p017_表2-1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.062,
+  "x0": 120,
+  "y0": 0,
+  "x1": 563,
+  "y1": 281,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p018_表2-2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.037,
+  "x0": 59,
+  "y0": 0,
+  "x1": 414,
+  "y1": 616,
+  "img": [
+   652,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p019_表2-3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.057,
+  "x0": 120,
+  "y0": 0,
+  "x1": 563,
+  "y1": 412,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p031_表3-1": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 1,
+  "fill": 0.104,
+  "x0": 120,
+  "y0": 0,
+  "x1": 563,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p033_表3-2": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 1,
+  "fill": 0.08,
+  "x0": 93,
+  "y0": 0,
+  "x1": 563,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p035_表3-3": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.097,
+  "x0": 93,
+  "y0": 0,
+  "x1": 563,
+  "y1": 381,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p037_表3-4": {
+  "kind": "全线表",
+  "h": 6,
+  "v": 2,
+  "fill": 0.094,
+  "x0": 93,
+  "y0": 0,
+  "x1": 563,
+  "y1": 413,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p038_表3-5": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 1,
+  "fill": 0.094,
+  "x0": 104,
+  "y0": 0,
+  "x1": 547,
+  "y1": 375,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p039_表3-6": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 1,
+  "fill": 0.084,
+  "x0": 120,
+  "y0": 0,
+  "x1": 571,
+  "y1": 412,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p040_表3-7": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 1,
+  "fill": 0.103,
+  "x0": 104,
+  "y0": 0,
+  "x1": 555,
+  "y1": 408,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p105_表1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 1,
+  "fill": 0.097,
+  "x0": 121,
+  "y0": 0,
+  "x1": 563,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "PT-38_Do_Non-Profit_Operators_Provide_Higher_Quality_of_Care_p018_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.069,
+  "x0": 55,
+  "y0": 0,
+  "x1": 541,
+  "y1": 411,
+  "img": [
+   1548,
+   1006
+  ]
+ },
+ "PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p005_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.01,
+  "x0": 12,
+  "y0": 0,
+  "x1": 628,
+  "y1": 543,
+  "img": [
+   1132,
+   977
+  ]
+ },
+ "PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p006_表1": {
+  "kind": "卡片表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.446,
+  "x0": 13,
+  "y0": 14,
+  "x1": 618,
+  "y1": 615,
+  "img": [
+   1131,
+   1089
+  ]
+ },
+ "PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p026_表2": {
+  "kind": "卡片表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.418,
+  "x0": 11,
+  "y0": 0,
+  "x1": 622,
+  "y1": 471,
+  "img": [
+   1131,
+   1106
+  ]
+ },
+ "CN-01_社会照顾_作为社会政策研究的一种新兴范式_岳经纶_p004_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.106,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 398,
+  "img": [
+   1549,
+   966
+  ]
+ },
+ "CN-18_长期护理保险会挤出家庭照护吗_基于2011_2018年CHARLS数据的实证分析_p009_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.079,
+  "x0": 61,
+  "y0": 0,
+  "x1": 577,
+  "y1": 382,
+  "img": [
+   1549,
+   966
+  ]
+ },
+ "CN-18_长期护理保险会挤出家庭照护吗_基于2011_2018年CHARLS数据的实证分析_p011_表5": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.033,
+  "x0": 62,
+  "y0": 0,
+  "x1": 577,
+  "y1": 371,
+  "img": [
+   1549,
+   966
+  ]
+ },
+ "CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p019_表1-1": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.118,
+  "x0": 7,
+  "y0": 7,
+  "x1": 573,
+  "y1": 637,
+  "img": [
+   1166,
+   1284
+  ]
+ },
+ "CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p023_表1-2": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.07,
+  "x0": 75,
+  "y0": 0,
+  "x1": 557,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p026_表1-3": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.082,
+  "x0": 82,
+  "y0": 0,
+  "x1": 558,
+  "y1": 408,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p121_表5-1": {
+  "kind": "横线表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 82,
+  "y0": 0,
+  "x1": 558,
+  "y1": 399,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "EN-15_Building_a_European_Care_Regime_EU_Governance_of_Natio_p005_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.088,
+  "x0": 56,
+  "y0": 0,
+  "x1": 599,
+  "y1": 195,
+  "img": [
+   1384,
+   572
+  ]
+ },
+ "EN-22_Aging_Out_of_Place_in_Singapore_Effects_of_Fragmented__p005_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.091,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 192,
+  "img": [
+   1549,
+   507
+  ]
+ },
+ "NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p011_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.086,
+  "x0": 58,
+  "y0": 0,
+  "x1": 575,
+  "y1": 332,
+  "img": [
+   1266,
+   778
+  ]
+ },
+ "NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p016_表2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.091,
+  "x0": 60,
+  "y0": 0,
+  "x1": 575,
+  "y1": 425,
+  "img": [
+   1266,
+   844
+  ]
+ },
+ "NE-09_中国政府创新扩散过程中的政策变迁模式_央地互动视角下上海自贸区的政策试验研究_p004_表2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.072,
+  "x0": 0,
+  "y0": 0,
+  "x1": 510,
+  "y1": 639,
+  "img": [
+   841,
+   1006
+  ]
+ },
+ "NE-09_中国政府创新扩散过程中的政策变迁模式_央地互动视角下上海自贸区的政策试验研究_p006_表4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.115,
+  "x0": 58,
+  "y0": 0,
+  "x1": 600,
+  "y1": 76,
+  "img": [
+   1549,
+   354
+  ]
+ },
+ "NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p007_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.111,
+  "x0": 39,
+  "y0": 0,
+  "x1": 639,
+  "y1": 414,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p008_表4": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.117,
+  "x0": 0,
+  "y0": 0,
+  "x1": 600,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p009_表5": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.072,
+  "x0": 7,
+  "y0": 0,
+  "x1": 639,
+  "y1": 300,
+  "img": [
+   1469,
+   691
+  ]
+ },
+ "NE-11_从地方探索到中央推广_政府创新扩散的影响机制_基于_36_个案例的清晰集定性比较分析_p005_表4": {
+  "kind": "卡片表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.138,
+  "x0": 39,
+  "y0": 0,
+  "x1": 639,
+  "y1": 353,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "NE-11_从地方探索到中央推广_政府创新扩散的影响机制_基于_36_个案例的清晰集定性比较分析_p008_表6": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.09,
+  "x0": 5,
+  "y0": 0,
+  "x1": 600,
+  "y1": 301,
+  "img": [
+   1549,
+   890
+  ]
+ },
+ "NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p006_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.075,
+  "x0": 50,
+  "y0": 2,
+  "x1": 589,
+  "y1": 348,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p013_表2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.116,
+  "x0": 50,
+  "y0": 0,
+  "x1": 589,
+  "y1": 414,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p015_表3": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.052,
+  "x0": 50,
+  "y0": 1,
+  "x1": 589,
+  "y1": 399,
+  "img": [
+   1549,
+   1006
+  ]
+ },
+ "NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p015_表4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.084,
+  "x0": 50,
+  "y0": 1,
+  "x1": 590,
+  "y1": 412,
+  "img": [
+   1549,
+   1005
+  ]
+ },
+ "EN-18_The_Politics_of_Care_Regimes_in_East_Asia_Reconfigurin_p006_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.101,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 318,
+  "img": [
+   1549,
+   811
+  ]
+ },
+ "EN-18_The_Politics_of_Care_Regimes_in_East_Asia_Reconfigurin_p007_表4": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.087,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 385,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-12_Similar_and_Yet_So_Different_Cash-for-Care_in_Six_Euro_p012_表2": {
+  "kind": "全线表",
+  "h": 0,
+  "v": 2,
+  "fill": 0.046,
+  "x0": 122,
+  "y0": 0,
+  "x1": 509,
+  "y1": 384,
+  "img": [
+   1096,
+   779
+  ]
+ },
+ "EN-12_Similar_and_Yet_So_Different_Cash-for-Care_in_Six_Euro_p015_表3": {
+  "kind": "全线表",
+  "h": 0,
+  "v": 4,
+  "fill": 0.04,
+  "x0": 65,
+  "y0": 0,
+  "x1": 564,
+  "y1": 384,
+  "img": [
+   1096,
+   779
+  ]
+ },
+ "EN-32_学术研究_长期护理政策的国际经验与中国探索_p003_表1": {
+  "kind": "横线表",
+  "h": 6,
+  "v": 0,
+  "fill": 0.11,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 396,
+  "img": [
+   1549,
+   966
+  ]
+ },
+ "EN-32_学术研究_长期护理政策的国际经验与中国探索_p010_表2": {
+  "kind": "全线表",
+  "h": 9,
+  "v": 4,
+  "fill": 0.105,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 397,
+  "img": [
+   1549,
+   965
+  ]
+ },
+ "EN-32_学术研究_长期护理政策的国际经验与中国探索_p015_表3": {
+  "kind": "卡片表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.134,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 398,
+  "img": [
+   1549,
+   966
+  ]
+ },
+ "EN-32_学术研究_长期护理政策的国际经验与中国探索_p016_表4": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.11,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 387,
+  "img": [
+   1549,
+   965
+  ]
+ },
+ "EN-01_Kocak_Celebi_2026_Visible-but-precarious_p013_表1": {
+  "kind": "卡片表",
+  "h": 9,
+  "v": 0,
+  "fill": 0.765,
+  "x0": 11,
+  "y0": 0,
+  "x1": 629,
+  "y1": 497,
+  "img": [
+   976,
+   772
+  ]
+ },
+ "EN-01_Kocak_Celebi_2026_Visible-but-precarious_p013_表2": {
+  "kind": "卡片表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.793,
+  "x0": 9,
+  "y0": 0,
+  "x1": 629,
+  "y1": 149,
+  "img": [
+   973,
+   241
+  ]
+ },
+ "EN-01_Kocak_Celebi_2026_Visible-but-precarious_p014_表3": {
+  "kind": "卡片表",
+  "h": 5,
+  "v": 0,
+  "fill": 0.838,
+  "x0": 9,
+  "y0": 0,
+  "x1": 630,
+  "y1": 122,
+  "img": [
+   973,
+   200
+  ]
+ },
+ "Reducing_waiting_times_in_the_Italian_NHS_p021_表1": {
+  "kind": "全线表",
+  "h": 12,
+  "v": 3,
+  "fill": 0.037,
+  "x0": 43,
+  "y0": 0,
+  "x1": 595,
+  "y1": 344,
+  "img": [
+   1548,
+   906
+  ]
+ },
+ "Reducing_waiting_times_in_the_Italian_NHS_p022_表2": {
+  "kind": "全线表",
+  "h": 16,
+  "v": 3,
+  "fill": 0.038,
+  "x0": 43,
+  "y0": 0,
+  "x1": 581,
+  "y1": 540,
+  "img": [
+   1548,
+   1310
+  ]
+ },
+ "Reducing_waiting_times_in_the_Italian_NHS_p022_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 57,
+  "y0": 0,
+  "x1": 594,
+  "y1": 310,
+  "img": [
+   1548,
+   824
+  ]
+ },
+ "muu009_p004_表1": {
+  "kind": "三线表",
+  "h": 4,
+  "v": 0,
+  "fill": 0.078,
+  "x0": 75,
+  "y0": 0,
+  "x1": 639,
+  "y1": 425,
+  "img": [
+   1296,
+   864
+  ]
+ },
+ "muu009_p012_表2": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.045,
+  "x0": 75,
+  "y0": 0,
+  "x1": 639,
+  "y1": 425,
+  "img": [
+   1296,
+   864
+  ]
+ },
+ "muu009_p013_表2": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.05,
+  "x0": 48,
+  "y0": 0,
+  "x1": 639,
+  "y1": 425,
+  "img": [
+   1296,
+   864
+  ]
+ },
+ "多元主体共担何以重塑家庭兜底责任_中芬养老服务体系的比较分析_撒浩轩_p006_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.102,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 289,
+  "img": [
+   1549,
+   780
+  ]
+ },
+ "多元主体共担何以重塑家庭兜底责任_中芬养老服务体系的比较分析_撒浩轩_p007_表1": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.085,
+  "x0": 60,
+  "y0": 0,
+  "x1": 579,
+  "y1": 397,
+  "img": [
+   1549,
+   965
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p006_表1": {
+  "kind": "全线表",
+  "h": 1,
+  "v": 3,
+  "fill": 0.102,
+  "x0": 60,
+  "y0": 0,
+  "x1": 578,
+  "y1": 398,
+  "img": [
+   1557,
+   972
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p008_表3": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.074,
+  "x0": 20,
+  "y0": 0,
+  "x1": 452,
+  "y1": 639,
+  "img": [
+   688,
+   972
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p009_表4": {
+  "kind": "全线表",
+  "h": 1,
+  "v": 3,
+  "fill": 0.113,
+  "x0": 60,
+  "y0": 0,
+  "x1": 578,
+  "y1": 306,
+  "img": [
+   1557,
+   867
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p011_表6": {
+  "kind": "全线表",
+  "h": 1,
+  "v": 2,
+  "fill": 0.119,
+  "x0": 60,
+  "y0": 0,
+  "x1": 578,
+  "y1": 398,
+  "img": [
+   1557,
+   972
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p011_表7": {
+  "kind": "全线表",
+  "h": 1,
+  "v": 3,
+  "fill": 0.111,
+  "x0": 60,
+  "y0": 0,
+  "x1": 578,
+  "y1": 366,
+  "img": [
+   1557,
+   972
+  ]
+ },
+ "雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p012_表8": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.118,
+  "x0": 60,
+  "y0": 0,
+  "x1": 578,
+  "y1": 324,
+  "img": [
+   1557,
+   910
+  ]
+ },
+ "CN-01_胡晓东-涂英琪_数字偏好_技能失衡与制度性摩擦_数字政务服务中行政负担年龄群体差异的解释性研究_p004_表1": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.104,
+  "x0": 68,
+  "y0": 3,
+  "x1": 571,
+  "y1": 173,
+  "img": [
+   1596,
+   676
+  ]
+ },
+ "CN-01_胡晓东-涂英琪_数字偏好_技能失衡与制度性摩擦_数字政务服务中行政负担年龄群体差异的解释性研究_p008_表4": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.049,
+  "x0": 68,
+  "y0": 3,
+  "x1": 571,
+  "y1": 116,
+  "img": [
+   1596,
+   525
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p011_表1": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.054,
+  "x0": 70,
+  "y0": 2,
+  "x1": 570,
+  "y1": 422,
+  "img": [
+   1234,
+   817
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p013_表2": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 69,
+  "y0": 0,
+  "x1": 570,
+  "y1": 422,
+  "img": [
+   1234,
+   817
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p017_表6": {
+  "kind": "三线表",
+  "h": 1,
+  "v": 0,
+  "fill": 0.059,
+  "x0": 70,
+  "y0": 0,
+  "x1": 570,
+  "y1": 422,
+  "img": [
+   1234,
+   817
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p017_表7": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.047,
+  "x0": 4,
+  "y0": 10,
+  "x1": 570,
+  "y1": 312,
+  "img": [
+   1234,
+   619
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p018_表8": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.077,
+  "x0": 71,
+  "y0": 9,
+  "x1": 569,
+  "y1": 421,
+  "img": [
+   1234,
+   816
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p018_表9": {
+  "kind": "三线表",
+  "h": 2,
+  "v": 0,
+  "fill": 0.048,
+  "x0": 4,
+  "y0": 0,
+  "x1": 570,
+  "y1": 276,
+  "img": [
+   1234,
+   551
+  ]
+ },
+ "CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p020_表11": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.071,
+  "x0": 69,
+  "y0": 0,
+  "x1": 570,
+  "y1": 422,
+  "img": [
+   1234,
+   817
+  ]
+ },
+ "EN-01_Tarshish_Unseen_and_unheard_recognition_and_its_role_i_p005_表1": {
+  "kind": "三线表",
+  "h": 3,
+  "v": 0,
+  "fill": 0.094,
+  "x0": 34,
+  "y0": 0,
+  "x1": 639,
+  "y1": 385,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p005_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.098,
+  "x0": 31,
+  "y0": 0,
+  "x1": 609,
+  "y1": 385,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p004_表1": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.108,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 189,
+  "img": [
+   1549,
+   501
+  ]
+ },
+ "EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p004_表2": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.115,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 385,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p005_表3": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.086,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 384,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p005_表4": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.094,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 384,
+  "img": [
+   1549,
+   936
+  ]
+ },
+ "EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p006_表5": {
+  "kind": "三线表",
+  "h": 0,
+  "v": 0,
+  "fill": 0.117,
+  "x0": 31,
+  "y0": 0,
+  "x1": 608,
+  "y1": 385,
+  "img": [
+   1549,
+   936
+  ]
+ }
+}

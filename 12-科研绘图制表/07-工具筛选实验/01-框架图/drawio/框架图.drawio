@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="experiment" version="26.0.0">
+  <diagram id="hk-c01-p054-fig2-10" name="框架图">
+    <mxGraphModel dx="900" dy="500" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="669" pageHeight="333" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="9.8" y="9.8" width="649.2" height="313.2" as="geometry" />
+        </mxCell>
+        <mxCell id="swd" value="Social Welfare&lt;br&gt;Department" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="59.0" y="21.6" width="98.3" height="41.3" as="geometry" />
+        </mxCell>
+        <mxCell id="eb" value="Education&lt;br&gt;Bureau" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="519.1" y="21.6" width="90.4" height="41.3" as="geometry" />
+        </mxCell>
+        <mxCell id="jo" value="Joint Office for Kindergartens&lt;br&gt;and Child Care Centres" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="243.8" y="76.7" width="180.9" height="53.1" as="geometry" />
+        </mxCell>
+        <mxCell id="sccc" value="Standalone Child&lt;br&gt;Care Centres" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="29.4" y="171.0" width="121.9" height="49.1" as="geometry" />
+        </mxCell>
+        <mxCell id="kccc" value="Kindergarten-cum-Child&lt;br&gt;Care Centres" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="228.1" y="179.0" width="192.7" height="53.1" as="geometry" />
+        </mxCell>
+        <mxCell id="kg" value="Kindergartens" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=12;strokeWidth=1.25;" vertex="1" parent="1">
+          <mxGeometry x="525.0" y="171.0" width="90.4" height="41.3" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E75B6;strokeWidth=1.3;" edge="1" parent="1" source="swd" target="jo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E75B6;strokeWidth=1.3;" edge="1" parent="1" source="eb" target="jo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E75B6;strokeWidth=1.3;" edge="1" parent="1" source="swd" target="sccc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E75B6;strokeWidth=1.3;" edge="1" parent="1" source="jo" target="kccc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E75B6;strokeWidth=1.3;" edge="1" parent="1" source="eb" target="kg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

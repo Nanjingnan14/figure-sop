@@ -1,0 +1,13 @@
+﻿编号,类型,工具,源token,通过项,满分,每项token,判定
+F-pptx,框架图,python-pptx 1.0.2,1135,5,6,227.0,5/6：纵跨箭杆偏斜 3.1°–9.3°、底排中框顶低 2.0 mm；需直接改 pptx 时选
+F-drawio,框架图,draw.io 桌面版,1361,5,6,272.2,5/6：纵跨箭杆偏斜 2.3°–6.6°、底排中框顶低 2.0 mm；需要图形界面或 SVG 时选
+F-dot,框架图,Graphviz 16.1.3 (dot),401,6,6,66.8,满分；版式规整对称、token 最低（调 margin 与 ranksep 后 168.6×84.7 mm）
+F-tex,框架图,LaTeX/TikZ (Tectonic 0.17),593,5,6,118.6,5/6：纵跨箭杆偏斜 3.1°–9.3°、底排中框顶低 2.0 mm；框位最贴模板
+D-mpl,数据图,matplotlib 3.11.2,886,6,6,147.7,满分；定制样式选
+D-sns,数据图,seaborn 0.13.2,977,6,6,162.8,满分；同模板比 matplotlib 多 91 token
+D-R,数据图,R 4.6.2 + ggplot2,,,6,,未跑：安装被安全策略拦截
+N-nx,网络图,networkx 3.7 + matplotlib,847,6,6,141.2,满分；4 面板圆排加权网络
+N-gv,网络图,Graphviz 16.1.3 (circo)+PIL 拼版,2680,2,6,1340.0,多面板非等大、字体回退、拼版仅 PNG
+N-gephi,网络图,Gephi,,,6,,未跑：本机无、未部署
+T-docx,三线表,python-docx,1396,6,6,232.7,满分；要 Word 交付时选
+T-tex,三线表,LaTeX booktabs (Tectonic 0.17),566,6,6,94.3,满分；表注上标星号 5.98 pt 单列

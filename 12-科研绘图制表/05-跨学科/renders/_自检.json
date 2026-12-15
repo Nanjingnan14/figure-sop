@@ -1,0 +1,1549 @@
+{
+ "summary": {
+  "n": 20,
+  "expected": 20,
+  "missing": [],
+  "dpi_mm_pass": 20,
+  "pdf_width_pass": 20,
+  "min_pt_pass": 20,
+  "gray_pass": 20,
+  "vector_pass": 20,
+  "pptx_checked": 4,
+  "pptx_pass": 4,
+  "png_diff_mm_max": 0.08,
+  "pdf_diff_mm_max": 0.0,
+  "min_pt_en": 5.8,
+  "min_pt_zh": 7.0,
+  "gray_min_gap": 29.8,
+  "chars_min": 180,
+  "fonts": [
+   "en 字体命中：Arial",
+   "zh 字体命中：Microsoft YaHei"
+  ],
+  "fonts_missing": [],
+  "fails": []
+ },
+ "conclusion": "20／20 组（10 模板 × 中英）四项全过：PNG 300 dpi、宽与目标差最大 0.08 mm，PDF 页宽差最大 0.00 mm；PDF 最小字号英 5.8 pt（≥5）、中 7.0 pt（≥7）；系列色灰度最小差 29.8（≥8）；PDF 文本层最少 180 字。不过 0 组；缺字体 0 项。",
+ "items": [
+  {
+   "code": "x01",
+   "discipline": "心理学",
+   "template": "SEM 路径图",
+   "stem": "x01_sem_path_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1653
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     139.95
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     140.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 495,
+    "min_pt": 7.0,
+    "max_pt": 10.5,
+    "small_spans": [
+     [
+      7.0,
+      ".09*"
+     ],
+     [
+      7.0,
+      ".12**"
+     ],
+     [
+      7.0,
+      ".14**"
+     ],
+     [
+      7.0,
+      ".16**"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#D9D9D9"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    217.0
+   ],
+   "gray_min_gap": 108.1,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x01",
+   "discipline": "心理学",
+   "template": "SEM 路径图",
+   "stem": "x01_sem_path_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1653
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     139.95
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     140.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 695,
+    "min_pt": 5.8,
+    "max_pt": 9.6,
+    "small_spans": [
+     [
+      5.8,
+      ".09*"
+     ],
+     [
+      5.8,
+      ".12**"
+     ],
+     [
+      5.8,
+      ".14**"
+     ],
+     [
+      5.8,
+      ".16**"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#D9D9D9"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    217.0
+   ],
+   "gray_min_gap": 108.1,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x02",
+   "discipline": "心理学、教育学",
+   "template": "元分析森林图（亚组＋I²）",
+   "stem": "x02_forest_meta_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1653
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     139.95
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     140.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 839,
+    "min_pt": 7.0,
+    "max_pt": 10.5,
+    "small_spans": [
+     [
+      7.0,
+      "OR 与 95% CI 为输入，合并值与 I² "
+     ],
+     [
+      7.0,
+      "总体 I² = 47.1%，Q = 20.80（"
+     ],
+     [
+      7.0,
+      "注：方块＝研究 OR，横线＝95% CI，方块面"
+     ],
+     [
+      7.1,
+      "I² = 15.2%，Q = 3.54（df ="
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7,
+    138.7
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x02",
+   "discipline": "心理学、教育学",
+   "template": "元分析森林图（亚组＋I²）",
+   "stem": "x02_forest_meta_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1653
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     139.95
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     140.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 1169,
+    "min_pt": 6.4,
+    "max_pt": 9.6,
+    "small_spans": [
+     [
+      6.4,
+      "Inputs are ORs and 95% C"
+     ],
+     [
+      6.4,
+      "Note. Squares = study OR"
+     ],
+     [
+      6.4,
+      "Overall I² = 47.1%, Q = "
+     ],
+     [
+      6.4,
+      "fixed-effect weight; dia"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7,
+    138.7
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x03",
+   "discipline": "管理学、心理学",
+   "template": "调节效应交互图（简单斜率）",
+   "stem": "x03_interaction_slopes_zh",
+   "lang": "zh",
+   "span": "单栏",
+   "target_mm": 80.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     944,
+     1039
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     87.97
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     80.0,
+     88.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 326,
+    "min_pt": 7.0,
+    "max_pt": 9.4,
+    "small_spans": [
+     [
+      7.0,
+      "w 取 −1SD／均值／+1SD，协变量取均值；"
+     ],
+     [
+      7.0,
+      "x、w 已标准化（原始 SD：0.86／0.74"
+     ],
+     [
+      7.0,
+      "低（−1 SD）"
+     ],
+     [
+      7.0,
+      "低（−1 SD）：b = 0.07，t = 1."
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x03",
+   "discipline": "管理学、心理学",
+   "template": "调节效应交互图（简单斜率）",
+   "stem": "x03_interaction_slopes_en",
+   "lang": "en",
+   "span": "单栏",
+   "target_mm": 90.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     1062,
+     1039
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     87.97
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     90.0,
+     88.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 535,
+    "min_pt": 6.2,
+    "max_pt": 8.2,
+    "small_spans": [
+     [
+      6.2,
+      "High (+1 SD): b = 0.49, "
+     ],
+     [
+      6.2,
+      "Low (−1 SD): b = 0.07, t"
+     ],
+     [
+      6.2,
+      "Mean: b = 0.28, t = 5.83"
+     ],
+     [
+      6.2,
+      "Simple slopes (x -> y)"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x04",
+   "discipline": "教育学",
+   "template": "效应量图（Cohen's d，按研究分层）",
+   "stem": "x04_effect_size_edu_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1771
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     149.94
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     150.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 982,
+    "min_pt": 7.0,
+    "max_pt": 10.5,
+    "small_spans": [
+     [
+      7.0,
+      "I² = 30.4%，Q = 8.62（df ="
+     ],
+     [
+      7.0,
+      "I² = 53.6%，Q = 15.07（df "
+     ],
+     [
+      7.0,
+      "中"
+     ],
+     [
+      7.0,
+      "基础教育 8 项、高等教育 7 项（15 行，示"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x04",
+   "discipline": "教育学",
+   "template": "效应量图（Cohen's d，按研究分层）",
+   "stem": "x04_effect_size_edu_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1771
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     149.94
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     150.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 1292,
+    "min_pt": 6.0,
+    "max_pt": 9.4,
+    "small_spans": [
+     [
+      6.0,
+      "Large"
+     ],
+     [
+      6.0,
+      "Medium"
+     ],
+     [
+      6.0,
+      "Small"
+     ],
+     [
+      6.4,
+      "8 basic-education and 7 "
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x05",
+   "discipline": "传播学",
+   "template": "语义共现网络图（社区＋度中心性）",
+   "stem": "x05_semantic_network_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1913
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     161.97
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     162.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 492,
+    "min_pt": 7.0,
+    "max_pt": 10.0,
+    "small_spans": [
+     [
+      7.0,
+      "Gephi 两表：renders/x05_gep"
+     ],
+     [
+      7.0,
+      "个性化推荐"
+     ],
+     [
+      7.0,
+      "低碳生活"
+     ],
+     [
+      7.0,
+      "信息疫情"
+     ]
+    ]
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#882255"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7,
+    75.0
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x05",
+   "discipline": "传播学",
+   "template": "语义共现网络图（社区＋度中心性）",
+   "stem": "x05_semantic_network_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1913
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     161.97
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     162.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 1223,
+    "min_pt": 5.9,
+    "max_pt": 8.9,
+    "small_spans": [
+     [
+      5.9,
+      "Adaptation"
+     ],
+     [
+      5.9,
+      "Affective comm."
+     ],
+     [
+      5.9,
+      "Agenda setting"
+     ],
+     [
+      5.9,
+      "Algo literacy"
+     ]
+    ]
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#882255"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    138.7,
+    75.0
+   ],
+   "gray_min_gap": 29.8,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x06",
+   "discipline": "人类学与质性研究",
+   "template": "编码树（三级范畴＋引语叶）",
+   "stem": "x06_coding_tree_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2008,
+     1536
+    ],
+    "dpi": 300.0,
+    "mm": [
+     170.01,
+     130.05
+    ],
+    "target_mm": 170.0,
+    "diff_mm": 0.01,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     130.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 864,
+    "min_pt": 7.51,
+    "max_pt": 11.99,
+    "small_spans": [
+     [
+      7.51,
+      "Q01 “ 证书要齐全”"
+     ],
+     [
+      7.51,
+      "Q02 “ 等了一整年”"
+     ],
+     [
+      7.51,
+      "Q03 “ 材料要留痕”"
+     ],
+     [
+      7.51,
+      "Q04 “ 月月都排名”"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#D9D9D9",
+    "#FFFFFF"
+   ],
+   "gray": [
+    0.0,
+    217.0,
+    255.0
+   ],
+   "gray_min_gap": 38.0,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": true,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true,
+    "pptx": true
+   }
+  },
+  {
+   "code": "x06",
+   "discipline": "人类学与质性研究",
+   "template": "编码树（三级范畴＋引语叶）",
+   "stem": "x06_coding_tree_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2126,
+     1536
+    ],
+    "dpi": 300.0,
+    "mm": [
+     180.0,
+     130.05
+    ],
+    "target_mm": 180.0,
+    "diff_mm": 0.0,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     130.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 1539,
+    "min_pt": 7.0,
+    "max_pt": 11.51,
+    "small_spans": [
+     [
+      7.0,
+      "Q01 “Papers first”"
+     ],
+     [
+      7.0,
+      "Q02 “Waited a year”"
+     ],
+     [
+      7.0,
+      "Q03 “Paper trail”"
+     ],
+     [
+      7.0,
+      "Q04 “Monthly ranking”"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#D9D9D9",
+    "#FFFFFF"
+   ],
+   "gray": [
+    0.0,
+    217.0,
+    255.0
+   ],
+   "gray_min_gap": 38.0,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": true,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true,
+    "pptx": true
+   }
+  },
+  {
+   "code": "x07",
+   "discipline": "法学与政策研究",
+   "template": "政策文本「主题—工具—时间」热力矩阵",
+   "stem": "x07_policy_matrix_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1299
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     109.98
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     110.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 298,
+    "min_pt": 7.0,
+    "max_pt": 10.5,
+    "small_spans": [
+     [
+      7.0,
+      "10–14"
+     ],
+     [
+      7.0,
+      "15–19"
+     ],
+     [
+      7.0,
+      "5–9"
+     ],
+     [
+      7.0,
+      "<5"
+     ]
+    ]
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x07",
+   "discipline": "法学与政策研究",
+   "template": "政策文本「主题—工具—时间」热力矩阵",
+   "stem": "x07_policy_matrix_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1299
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     109.98
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     110.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 575,
+    "min_pt": 6.3,
+    "max_pt": 9.4,
+    "small_spans": [
+     [
+      6.3,
+      "Note. Cells are clause c"
+     ],
+     [
+      6.3,
+      "Synthetic policy-text da"
+     ],
+     [
+      6.4,
+      "10–14"
+     ],
+     [
+      6.4,
+      "15–19"
+     ]
+    ]
+   },
+   "colors": [
+    "#E8F0F7",
+    "#B7D2E8",
+    "#6FA8CE",
+    "#2C6EA8",
+    "#08306B"
+   ],
+   "gray": [
+    238.8,
+    206.4,
+    161.4,
+    106.4,
+    50.3
+   ],
+   "gray_min_gap": 32.4,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x08",
+   "discipline": "人口学",
+   "template": "人口金字塔＋Lexis 示意",
+   "stem": "x08_population_lexis_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2007,
+     1984
+    ],
+    "dpi": 300.0,
+    "mm": [
+     169.93,
+     167.98
+    ],
+    "target_mm": 170.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     168.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 444,
+    "min_pt": 7.0,
+    "max_pt": 10.2,
+    "small_spans": [
+     [
+      7.0,
+      "0"
+     ],
+     [
+      7.0,
+      "0"
+     ],
+     [
+      7.0,
+      "0"
+     ],
+     [
+      7.0,
+      "0–4"
+     ]
+    ]
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#D9D9D9"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    217.0
+   ],
+   "gray_min_gap": 44.3,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x08",
+   "discipline": "人口学",
+   "template": "人口金字塔＋Lexis 示意",
+   "stem": "x08_population_lexis_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2125,
+     1984
+    ],
+    "dpi": 300.0,
+    "mm": [
+     179.92,
+     167.98
+    ],
+    "target_mm": 180.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     168.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 744,
+    "min_pt": 6.2,
+    "max_pt": 9.0,
+    "small_spans": [
+     [
+      6.2,
+      "2000"
+     ],
+     [
+      6.2,
+      "2005"
+     ],
+     [
+      6.2,
+      "2010"
+     ],
+     [
+      6.2,
+      "2015"
+     ]
+    ]
+   },
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#D9D9D9"
+   ],
+   "gray": [
+    108.9,
+    172.7,
+    217.0
+   ],
+   "gray_min_gap": 44.3,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x09",
+   "discipline": "经济学",
+   "template": "RD 断点图",
+   "stem": "x09_rdd_zh",
+   "lang": "zh",
+   "span": "单栏",
+   "target_mm": 80.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     944,
+     1157
+    ],
+    "dpi": 300.0,
+    "mm": [
+     79.93,
+     97.96
+    ],
+    "target_mm": 80.0,
+    "diff_mm": -0.07,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     80.0,
+     98.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 180,
+    "min_pt": 7.0,
+    "max_pt": 9.0,
+    "small_spans": [
+     [
+      7.0,
+      "cutoff = 70"
+     ],
+     [
+      7.0,
+      "右拟合"
+     ],
+     [
+      7.0,
+      "实线为带宽 10 内断点两侧二次拟合，虚线为断点"
+     ],
+     [
+      7.0,
+      "左拟合"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x09",
+   "discipline": "经济学",
+   "template": "RD 断点图",
+   "stem": "x09_rdd_en",
+   "lang": "en",
+   "span": "单栏",
+   "target_mm": 90.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     1062,
+     1157
+    ],
+    "dpi": 300.0,
+    "mm": [
+     89.92,
+     97.96
+    ],
+    "target_mm": 90.0,
+    "diff_mm": -0.08,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     90.0,
+     98.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 379,
+    "min_pt": 6.1,
+    "max_pt": 8.0,
+    "small_spans": [
+     [
+      6.1,
+      "Note. Hollow circles = 1"
+     ],
+     [
+      6.1,
+      "Solid lines = quadratic "
+     ],
+     [
+      6.1,
+      "left fitted value at the"
+     ],
+     [
+      6.1,
+      "shaded bands = [60, 70] "
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00"
+   ],
+   "gray": [
+    0.0,
+    108.9,
+    172.7
+   ],
+   "gray_min_gap": 63.8,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": false,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true
+   }
+  },
+  {
+   "code": "x10",
+   "discipline": "管理学",
+   "template": "QCA 组态图（实心／空心符号矩阵）",
+   "stem": "x10_qca_config_zh",
+   "lang": "zh",
+   "span": "通栏",
+   "target_mm": 170.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2008,
+     1536
+    ],
+    "dpi": 300.0,
+    "mm": [
+     170.01,
+     130.05
+    ],
+    "target_mm": 170.0,
+    "diff_mm": 0.01,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     170.0,
+     130.0
+    ],
+    "diff_mm": 0.0,
+    "width_ok": true,
+    "chars": 313,
+    "min_pt": 7.51,
+    "max_pt": 11.0,
+    "small_spans": [
+     [
+      7.51,
+      "存在· 核心"
+     ],
+     [
+      7.51,
+      "存在· 边缘"
+     ],
+     [
+      7.51,
+      "缺失· 核心"
+     ],
+     [
+      7.51,
+      "缺失· 边缘"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#D9D9D9",
+    "#FFFFFF"
+   ],
+   "gray": [
+    0.0,
+    217.0,
+    255.0
+   ],
+   "gray_min_gap": 38.0,
+   "min_pt_need": 7.0,
+   "font_note": "zh 字体命中：Microsoft YaHei",
+   "has_pptx": true,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true,
+    "pptx": true
+   }
+  },
+  {
+   "code": "x10",
+   "discipline": "管理学",
+   "template": "QCA 组态图（实心／空心符号矩阵）",
+   "stem": "x10_qca_config_en",
+   "lang": "en",
+   "span": "通栏",
+   "target_mm": 180.0,
+   "width_source": "英 90／180 mm：Nature — Formatting guide（04-渠道与工具/01-线上渠道清单.md §二 N2 行，已核）；中 80／170 mm：本工程口径（中文社科刊无统一入口，同文件 §三，待核）",
+   "png": {
+    "px": [
+     2126,
+     1536
+    ],
+    "dpi": 300.0,
+    "mm": [
+     180.0,
+     130.05
+    ],
+    "target_mm": 180.0,
+    "diff_mm": 0.0,
+    "ok": true
+   },
+   "pdf": {
+    "pages": 1,
+    "mm": [
+     180.0,
+     130.0
+    ],
+    "diff_mm": -0.0,
+    "width_ok": true,
+    "chars": 662,
+    "min_pt": 7.0,
+    "max_pt": 10.6,
+    "small_spans": [
+     [
+      7.0,
+      "Absent, core"
+     ],
+     [
+      7.0,
+      "Absent, peripheral"
+     ],
+     [
+      7.0,
+      "Present, core"
+     ],
+     [
+      7.0,
+      "Present, peripheral"
+     ]
+    ]
+   },
+   "colors": [
+    "#000000",
+    "#D9D9D9",
+    "#FFFFFF"
+   ],
+   "gray": [
+    0.0,
+    217.0,
+    255.0
+   ],
+   "gray_min_gap": 38.0,
+   "min_pt_need": 5.0,
+   "font_note": "en 字体命中：Arial",
+   "has_pptx": true,
+   "pass": {
+    "dpi_mm": true,
+    "pdf_width": true,
+    "min_pt": true,
+    "gray": true,
+    "vector": true,
+    "pptx": true
+   }
+  }
+ ]
+}

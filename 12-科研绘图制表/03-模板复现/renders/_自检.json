@@ -1,0 +1,1028 @@
+{
+ "struct": {
+  "pptx": "F:\\APPF\\workbuddy工作空间\\project-060-SOP总库\\12-科研绘图制表\\03-模板复现\\renders\\struct\\struct_all.pptx",
+  "pages": [
+   {
+    "id": "T01",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 15,
+     "labels": 3,
+     "lines": 18,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 1,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 14
+    }
+   },
+   {
+    "id": "T02",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 18,
+     "labels": 4,
+     "lines": 8,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 2,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 17
+    }
+   },
+   {
+    "id": "T03",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 14,
+     "labels": 4,
+     "lines": 8,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 3,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 4,
+     "n_b": 10
+    }
+   },
+   {
+    "id": "T04",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 9,
+     "labels": 10,
+     "lines": 13,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 4,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 8
+    }
+   },
+   {
+    "id": "T05",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 15,
+     "labels": 4,
+     "lines": 12,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 5,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 3,
+     "n_b": 12
+    }
+   },
+   {
+    "id": "T06",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 17,
+     "labels": 6,
+     "lines": 15,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 6,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 16
+    }
+   },
+   {
+    "id": "T07",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 12,
+     "labels": 5,
+     "lines": 6,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 7,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 11
+    }
+   },
+   {
+    "id": "T08",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 10,
+     "labels": 2,
+     "lines": 12,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 8,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 9
+    }
+   },
+   {
+    "id": "T09",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 11,
+     "labels": 2,
+     "lines": 22,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 9,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 10
+    }
+   },
+   {
+    "id": "T10",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 5,
+     "labels": 7,
+     "lines": 14,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 10,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 4,
+     "n_b": 1
+    }
+   },
+   {
+    "id": "T11",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 15,
+     "labels": 2,
+     "lines": 17,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 11,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 4,
+     "n_b": 11
+    }
+   },
+   {
+    "id": "T12",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 8,
+     "labels": 7,
+     "lines": 7,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 12,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 247.4,
+     "diff": 30.4,
+     "ok": true,
+     "n_a": 3,
+     "n_b": 5
+    }
+   },
+   {
+    "id": "T13",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 5,
+     "labels": 4,
+     "lines": 2,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 13,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 4
+    }
+   },
+   {
+    "id": "T14",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 5,
+     "labels": 2,
+     "lines": 12,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 14,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 4
+    }
+   },
+   {
+    "id": "P1",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 16,
+     "labels": 7,
+     "lines": 12,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 15,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 252.1,
+     "diff": 35.1,
+     "ok": true,
+     "n_a": 3,
+     "n_b": 13
+    }
+   },
+   {
+    "id": "P2",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 8,
+     "labels": 5,
+     "lines": 15,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 16,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 7
+    }
+   },
+   {
+    "id": "P3",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 7,
+     "labels": 6,
+     "lines": 10,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 17,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 6
+    }
+   },
+   {
+    "id": "P4",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 17,
+     "labels": 6,
+     "lines": 4,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 18,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 2,
+     "n_b": 15
+    }
+   },
+   {
+    "id": "P5",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 13,
+     "labels": 5,
+     "lines": 6,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 19,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 12
+    }
+   },
+   {
+    "id": "P6",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 7,
+     "labels": 2,
+     "lines": 7,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 20,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 2,
+     "n_b": 5
+    }
+   },
+   {
+    "id": "P7",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 14,
+     "labels": 5,
+     "lines": 0,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 21,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 251.5,
+     "diff": 34.5,
+     "ok": true,
+     "n_a": 3,
+     "n_b": 11
+    }
+   },
+   {
+    "id": "P8",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 16,
+     "labels": 6,
+     "lines": 0,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 22,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 3,
+     "n_b": 13
+    }
+   },
+   {
+    "id": "P9",
+    "geometry_ok": true,
+    "geometry": {
+     "margin": [],
+     "overlap": [],
+     "edge": [],
+     "uniform": [],
+     "font": [],
+     "fill": []
+    },
+    "stat": {
+     "boxes": 14,
+     "labels": 10,
+     "lines": 36,
+     "fills": [
+      "D9D9D9"
+     ]
+    },
+    "gray": {
+     "page": 23,
+     "mode": "填充 vs 无填充",
+     "mean_a": 217.0,
+     "mean_b": 255.0,
+     "diff": 38.0,
+     "ok": true,
+     "n_a": 1,
+     "n_b": 13
+    }
+   }
+  ],
+  "render": {
+   "pages": 23,
+   "p_style": 0,
+   "outer_shdw": 0,
+   "trunc": [],
+   "ok": true
+  },
+  "geometry_fail": [],
+  "gray_fail": [],
+  "gray_na": []
+ },
+ "table": {
+  "dir": "F:\\APPF\\workbuddy工作空间\\project-060-SOP总库\\12-科研绘图制表\\03-模板复现\\renders\\table",
+  "tables": [
+   {
+    "file": "B10_en.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.0
+     ],
+     "fonts": [
+      "Times New Roman"
+     ],
+     "rows": 7,
+     "cols": 5,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 436,
+     "pdf_chars": 436,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 38.7,
+     "mean_mid": 104.3,
+     "diff": 65.6,
+     "ok": true
+    }
+   },
+   {
+    "file": "B10_zh.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.5
+     ],
+     "fonts": [
+      "宋体"
+     ],
+     "rows": 7,
+     "cols": 5,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 233,
+     "pdf_chars": 233,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 31.6,
+     "mean_mid": 104.3,
+     "diff": 72.7,
+     "ok": true
+    }
+   },
+   {
+    "file": "B1_en.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.0
+     ],
+     "fonts": [
+      "Times New Roman"
+     ],
+     "rows": 6,
+     "cols": 6,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 345,
+     "pdf_chars": 345,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 38.7,
+     "mean_mid": 101.9,
+     "diff": 63.1,
+     "ok": true
+    }
+   },
+   {
+    "file": "B1_zh.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.5
+     ],
+     "fonts": [
+      "宋体"
+     ],
+     "rows": 6,
+     "cols": 6,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 179,
+     "pdf_chars": 179,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 31.6,
+     "mean_mid": 104.3,
+     "diff": 72.7,
+     "ok": true
+    }
+   },
+   {
+    "file": "B2_en.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.0
+     ],
+     "fonts": [
+      "Times New Roman"
+     ],
+     "rows": 13,
+     "cols": 4,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 469,
+     "pdf_chars": 469,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 38.7,
+     "mean_mid": 101.9,
+     "diff": 63.1,
+     "ok": true
+    }
+   },
+   {
+    "file": "B2_zh.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.5
+     ],
+     "fonts": [
+      "宋体"
+     ],
+     "rows": 13,
+     "cols": 4,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 312,
+     "pdf_chars": 312,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 31.6,
+     "mean_mid": 104.3,
+     "diff": 72.7,
+     "ok": true
+    }
+   },
+   {
+    "file": "B5_en.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.0
+     ],
+     "fonts": [
+      "Times New Roman"
+     ],
+     "rows": 5,
+     "cols": 5,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 416,
+     "pdf_chars": 416,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 38.7,
+     "mean_mid": 101.9,
+     "diff": 63.1,
+     "ok": true
+    }
+   },
+   {
+    "file": "B5_zh.docx",
+    "geometry": {
+     "top": 1.5,
+     "bottom": 1.5,
+     "mid": 1.0,
+     "no_side": true,
+     "no_inside_h": true,
+     "sizes": [
+      9.0,
+      10.5
+     ],
+     "fonts": [
+      "宋体"
+     ],
+     "rows": 5,
+     "cols": 5,
+     "caption_before": true,
+     "note_after": true,
+     "wide": 16.0
+    },
+    "geometry_ok": true,
+    "pages": 1,
+    "trunc": {
+     "docx_chars": 182,
+     "pdf_chars": 182,
+     "ok": true
+    },
+    "render_ok": true,
+    "gray": {
+     "bands": 3,
+     "top_px": 6,
+     "mid_px": 4,
+     "mean_top": 31.6,
+     "mean_mid": 104.3,
+     "diff": 72.7,
+     "ok": true
+    }
+   }
+  ],
+  "geometry_fail": [],
+  "render_fail": [],
+  "gray_fail": []
+ },
+ "conclusion": "结构图 23 页：几何不过 0 页（安全边／同类框交叠／箭头端点在框边 ≤0.02cm／同层等宽等高／字号阶梯／填充色数，六项）；渲染 23 页、一页一图，p:style 0、outerShdw 0、文字截断 0 页；灰度差 30.4–38.0（阈值 8），不过 0 页，不可比 0 页。三线表 8 份：三线 1.5／1.0／1.5 pt、无竖线、表题在上表注在下，不过 0 份；渲染一页且不截断，不过 0 份；灰度（顶线窗口 vs 栏目线窗口）不过 0 份。"
+}

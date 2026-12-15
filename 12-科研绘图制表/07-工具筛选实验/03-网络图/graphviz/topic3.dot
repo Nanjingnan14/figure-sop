@@ -1,0 +1,32 @@
+digraph topic3 {
+  graph [layout=circo, overlap=false, bgcolor="white", pad=0.05, fontname="Arial", fontsize=10, label="Topic 3: Elder and Patient Care (7.38%)", labelloc=t];
+  node [shape=point, width=0.06, color="#555555", fontname="Arial", fontsize=8];
+  n0 [xlabel="care", fontname="Arial-Bold"];
+  n1 [xlabel="elderly", fontname="Arial-Bold"];
+  n2 [xlabel="patient", fontname="Arial-Bold"];
+  n3 [xlabel="hospital"];
+  n4 [xlabel="nurse"];
+  n5 [xlabel="health"];
+  n6 [xlabel="help"];
+  n7 [xlabel="family"];
+  n8 [xlabel="elder"];
+  n9 [xlabel="resident"];
+  n10 [xlabel="assistance"];
+  n11 [xlabel="age"];
+  n0 -> n1 [dir=none, penwidth=0.7, color="#66666688"];
+  n0 -> n4 [dir=none, penwidth=0.9, color="#66666688"];
+  n0 -> n7 [dir=none, penwidth=1.4, color="#66666688"];
+  n0 -> n10 [dir=none, penwidth=2.6, color="#66666688"];
+  n1 -> n5 [dir=none, penwidth=2.6, color="#66666688"];
+  n1 -> n9 [dir=none, penwidth=2.4, color="#66666688"];
+  n2 -> n5 [dir=none, penwidth=2.1, color="#66666688"];
+  n2 -> n6 [dir=none, penwidth=2.6, color="#66666688"];
+  n2 -> n7 [dir=none, penwidth=1.4, color="#66666688"];
+  n2 -> n8 [dir=none, penwidth=1.1, color="#66666688"];
+  n4 -> n8 [dir=none, penwidth=1.9, color="#66666688"];
+  n4 -> n11 [dir=none, penwidth=1.6, color="#66666688"];
+  n5 -> n11 [dir=none, penwidth=0.9, color="#66666688"];
+  n7 -> n8 [dir=none, penwidth=1.6, color="#66666688"];
+  n9 -> n10 [dir=none, penwidth=2.1, color="#66666688"];
+  n10 -> n11 [dir=none, penwidth=2.1, color="#66666688"];
+}

@@ -1,0 +1,43 @@
+﻿row_type,condition_zh,condition_en,config,presence,role,value
+condition,资源基础,Resource base,C1,1,core,
+condition,高层支持,Top support,C1,1,core,
+condition,跨部门协同,Cross-unit tie,C1,1,peripheral,
+condition,数字能力,Digital capability,C1,0,peripheral,
+condition,激励强度,Incentive,C1,1,peripheral,
+condition,外部压力,External pressure,C1,0,peripheral,
+condition,资源基础,Resource base,C2,1,core,
+condition,高层支持,Top support,C2,0,peripheral,
+condition,跨部门协同,Cross-unit tie,C2,1,core,
+condition,数字能力,Digital capability,C2,1,core,
+condition,激励强度,Incentive,C2,0,peripheral,
+condition,外部压力,External pressure,C2,1,peripheral,
+condition,资源基础,Resource base,C3,0,peripheral,
+condition,高层支持,Top support,C3,1,core,
+condition,跨部门协同,Cross-unit tie,C3,1,peripheral,
+condition,数字能力,Digital capability,C3,1,core,
+condition,激励强度,Incentive,C3,1,core,
+condition,外部压力,External pressure,C3,0,peripheral,
+condition,资源基础,Resource base,C4,1,peripheral,
+condition,高层支持,Top support,C4,1,peripheral,
+condition,跨部门协同,Cross-unit tie,C4,0,core,
+condition,数字能力,Digital capability,C4,1,core,
+condition,激励强度,Incentive,C4,1,core,
+condition,外部压力,External pressure,C4,1,core,
+fit,一致性,Consistency,C1,,,0.91
+fit,一致性,Consistency,C2,,,0.89
+fit,一致性,Consistency,C3,,,0.87
+fit,一致性,Consistency,C4,,,0.93
+fit,原始覆盖度,Raw coverage,C1,,,0.42
+fit,原始覆盖度,Raw coverage,C2,,,0.38
+fit,原始覆盖度,Raw coverage,C3,,,0.31
+fit,原始覆盖度,Raw coverage,C4,,,0.27
+fit,唯一覆盖度,Unique coverage,C1,,,0.12
+fit,唯一覆盖度,Unique coverage,C2,,,0.09
+fit,唯一覆盖度,Unique coverage,C3,,,0.06
+fit,唯一覆盖度,Unique coverage,C4,,,0.04
+fit,案例数,N cases,C1,,,5
+fit,案例数,N cases,C2,,,4
+fit,案例数,N cases,C3,,,4
+fit,案例数,N cases,C4,,,3
+solution,解的一致性,Solution consistency,,,,0.892
+solution,解的总覆盖度,Solution coverage,,,,0.764

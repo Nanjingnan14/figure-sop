@@ -1,0 +1,36 @@
+digraph topic1 {
+  graph [layout=circo, overlap=false, bgcolor="white", pad=0.05, fontname="Arial", fontsize=10, label="Topic 1: Professionalised Childcare and Age-Specific Experience (25.94%)", labelloc=t];
+  node [shape=point, width=0.06, color="#555555", fontname="Arial", fontsize=8];
+  n0 [xlabel="children", fontname="Arial-Bold"];
+  n1 [xlabel="care", fontname="Arial-Bold"];
+  n2 [xlabel="age", fontname="Arial-Bold"];
+  n3 [xlabel="childcare"];
+  n4 [xlabel="professional"];
+  n5 [xlabel="nanny"];
+  n6 [xlabel="mother"];
+  n7 [xlabel="baby"];
+  n8 [xlabel="experience"];
+  n9 [xlabel="time"];
+  n10 [xlabel="work"];
+  n11 [xlabel="family"];
+  n0 -> n2 [dir=none, penwidth=1.4, color="#66666688"];
+  n0 -> n11 [dir=none, penwidth=2.6, color="#66666688"];
+  n1 -> n4 [dir=none, penwidth=1.4, color="#66666688"];
+  n1 -> n6 [dir=none, penwidth=0.7, color="#66666688"];
+  n1 -> n8 [dir=none, penwidth=1.4, color="#66666688"];
+  n2 -> n10 [dir=none, penwidth=1.1, color="#66666688"];
+  n3 -> n4 [dir=none, penwidth=1.1, color="#66666688"];
+  n3 -> n5 [dir=none, penwidth=0.9, color="#66666688"];
+  n3 -> n7 [dir=none, penwidth=1.4, color="#66666688"];
+  n3 -> n9 [dir=none, penwidth=1.1, color="#66666688"];
+  n4 -> n8 [dir=none, penwidth=0.7, color="#66666688"];
+  n5 -> n9 [dir=none, penwidth=1.4, color="#66666688"];
+  n5 -> n10 [dir=none, penwidth=1.4, color="#66666688"];
+  n5 -> n11 [dir=none, penwidth=2.4, color="#66666688"];
+  n6 -> n9 [dir=none, penwidth=1.1, color="#66666688"];
+  n6 -> n10 [dir=none, penwidth=1.4, color="#66666688"];
+  n7 -> n8 [dir=none, penwidth=2.6, color="#66666688"];
+  n7 -> n10 [dir=none, penwidth=2.1, color="#66666688"];
+  n8 -> n9 [dir=none, penwidth=0.7, color="#66666688"];
+  n8 -> n11 [dir=none, penwidth=0.7, color="#66666688"];
+}

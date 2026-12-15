@@ -1,0 +1,16 @@
+﻿study_zh,study_en,layer_zh,layer_en,n_treat,n_control,d,ci_low,ci_high
+研究 01（2019）,Study 01 (2019),基础教育,Basic education,62,58,0.22,0.05,0.39
+研究 02（2019）,Study 02 (2019),基础教育,Basic education,48,46,0.41,0.19,0.63
+研究 03（2020）,Study 03 (2020),基础教育,Basic education,55,52,0.58,0.36,0.8
+研究 04（2020）,Study 04 (2020),基础教育,Basic education,44,41,0.33,0.1,0.56
+研究 05（2021）,Study 05 (2021),基础教育,Basic education,50,49,0.67,0.44,0.9
+研究 06（2021）,Study 06 (2021),基础教育,Basic education,58,55,0.28,0.06,0.5
+研究 07（2022）,Study 07 (2022),基础教育,Basic education,72,70,0.47,0.27,0.67
+研究 08（2023）,Study 08 (2023),基础教育,Basic education,46,44,0.52,0.3,0.74
+研究 09（2019）,Study 09 (2019),高等教育,Higher education,64,60,0.15,-0.06,0.36
+研究 10（2020）,Study 10 (2020),高等教育,Higher education,52,50,0.34,0.12,0.56
+研究 11（2020）,Study 11 (2020),高等教育,Higher education,42,40,0.26,0.03,0.49
+研究 12（2021）,Study 12 (2021),高等教育,Higher education,49,47,0.45,0.23,0.67
+研究 13（2022）,Study 13 (2022),高等教育,Higher education,56,54,0.19,-0.02,0.4
+研究 14（2022）,Study 14 (2022),高等教育,Higher education,66,62,0.39,0.18,0.6
+研究 15（2023）,Study 15 (2023),高等教育,Higher education,45,43,0.5,0.28,0.72

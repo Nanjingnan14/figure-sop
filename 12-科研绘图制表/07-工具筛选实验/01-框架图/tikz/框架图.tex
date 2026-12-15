@@ -1,0 +1,25 @@
+\documentclass[border=0pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\definecolor{arrowblue}{HTML}{2E75B6}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=-1cm,
+  box/.style={draw=black,line width=0.6pt,fill=white,align=center,
+              font=\fontsize{8}{9.6}\selectfont,inner sep=2pt},
+  arr/.style={-{Triangle[length=1.8mm,width=1.3mm]},draw=arrowblue,line width=0.7pt}]
+  \draw[line width=0.9pt] (0.02,0.02) rectangle (16.98,8.43);
+  \node[box,minimum width=2.50cm,minimum height=1.05cm] (swd)  at (2.75,1.075) {Social Welfare\\Department};
+  \node[box,minimum width=2.30cm,minimum height=1.05cm] (eb)   at (14.35,1.075) {Education\\Bureau};
+  \node[box,minimum width=4.60cm,minimum height=1.35cm] (jo)   at (8.50,2.625) {Joint Office for Kindergartens\\and Child Care Centres};
+  \node[box,minimum width=3.10cm,minimum height=1.25cm] (sccc) at (2.30,4.975) {Standalone Child\\Care Centres};
+  \node[box,minimum width=4.90cm,minimum height=1.35cm] (kccc) at (8.25,5.225) {Kindergarten-cum-Child\\Care Centres};
+  \node[box,minimum width=2.30cm,minimum height=1.05cm] (kg)   at (14.50,4.875) {Kindergartens};
+  \draw[arr] (3.00,1.60) -- (7.20,1.95);
+  \draw[arr] (13.90,1.60) -- (9.80,1.95);
+  \draw[arr] (2.75,1.60) -- (2.30,4.35);
+  \draw[arr] (8.40,3.30) -- (8.25,4.55);
+  \draw[arr] (14.35,1.60) -- (14.50,4.35);
+\end{tikzpicture}
+\end{document}

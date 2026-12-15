@@ -1,0 +1,458 @@
+﻿id,语种,类型,主类码,功能码,用途,可参数化,对应模板,备注
+EN-16_Burchardt_2025_reframing-LTC_p006_图1,英文,图,L1,P2,需求与体验汇聚为可及性,no,T01,三层同心弧带，T01 无弧带槽位
+EN-16_Burchardt_2025_reframing-LTC_p010_图2,英文,图,D1,D1,分年龄与收入的需求量,yes,无,无数据图模板
+EN-16_Burchardt_2025_reframing-LTC_p011_图3,英文,图,D1,D1,收入与需求量的预测曲线,yes,无,带置信区间
+EN-16_Burchardt_2025_reframing-LTC_p015_图4,英文,图,D2,D2,各体验维度占比,yes,无,横条
+EN-16_Burchardt_2025_reframing-LTC_p016_图5,英文,图,D2,D2,按族裔比较体验差异,yes,无,横条
+EN-30_ILO_2018_care-work-and-care-jobs_p029_图1,英文,图,L10,待核,待核,no,无,待核：裁到正文页，图未入画
+EN-30_ILO_2018_care-work-and-care-jobs_p170_图3-5,英文,图,D3,D3,支出与预期寿命的关系,yes,无,带国名标注
+EN-30_ILO_2018_care-work-and-care-jobs_p177_图3-9,英文,图,L10,待核,待核,no,无,待核：裁到 Box 3.2 文本，无图
+EN-30_ILO_2018_care-work-and-care-jobs_p248_图4-9,英文,图,L10,待核,待核,no,无,待核：裁到 Box 4.6 文本，无图
+EN-30_ILO_2018_care-work-and-care-jobs_p256_图4-9,英文,图,L10,待核,待核,no,无,待核：裁到 Box 4.8 文本，无图
+EN-30_ILO_2018_care-work-and-care-jobs_p263_图4-9,英文,图,L10,待核,待核,no,无,待核：裁到 Box 4.9 文本，无图
+EN-30_ILO_2018_care-work-and-care-jobs_p272_图4-9,英文,图,D2,D2,各集群国别的指标对比,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p309_图5-5,英文,图,D2,D2,附加就业的部门分配,yes,无,饼图
+EN-30_ILO_2018_care-work-and-care-jobs_p315_图5-8,英文,图,D2,D2,按性别的就业增量,yes,无,
+家庭照护为何错位_长护险政策学习的多源流分析_p012_图1,中文,图,L9,P4,政策窗口的三源流时序,yes,T11,三轨并列，T11 无轨道分层
+HK-E-04_JC_Stand-by-U_in-home_respite_service_model_-_study__p005_图1,英文,图,L2,P3,干预组服务流程,yes,无,含判断菱形与侧支
+HK-E-04_JC_Stand-by-U_in-home_respite_service_model_-_study__p006_图2,英文,图,L2,P3,对照组筛选评估流程,yes,无,含判断菱形与侧支
+HK-E-04_JC_Stand-by-U_in-home_respite_service_model_-_study__p009_图3,英文,图,L1,P3,两类提供者汇合后结案,yes,T01,汇聚后有回访回环
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p003_图1,英文,图,L1,P6,券制方案要素与加入条件,no,T01,长文本块，元素类型超四类
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p021_图2-1,英文,图,D1,D1,男女参与率时序,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p021_图2-2,英文,图,D10,D10,家庭数与参与率双轴,yes,无,柱线双轴
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p022_图2-3,英文,图,D1,D1,按婚姻状况的参与率,yes,无,多条折线
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p023_图2-4,英文,图,D1,D1,按年龄的参与率,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p025_图2-5,英文,图,D10,D10,学前开支与占比双轴,yes,无,柱线双轴
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p029_图2-6,英文,图,D11,D11,可塑性与投入的示意关系,no,无,无刻度示意曲线
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p029_图2-7,英文,图,D11,D11,大脑发育阶段示意曲线,yes,无,阶段轴无刻度
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p035_图2-8,英文,图,D10,D10,七地分龄参与率小图阵,yes,无,3×3 子图
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p043_图2-9,英文,图,D10,D10,各国学前开支与占比,yes,无,柱线双轴
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p054_图2-10,英文,图,L1,P2,两部门汇入联席再分三类,yes,T01,汇聚后分岔，T01 无下游槽位
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p070_图3-1,英文,图,L4,P6,三类服务构成优质照顾,yes,T14,空心粗箭头
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p109_图4-1,英文,图,D6,D6,受助中心空间分布,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p110_图4-2,英文,图,D5,D5,分区与类别的热力,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p111_图4-3,英文,图,D6,D6,附属中心空间分布,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p112_图4-4,英文,图,D5,D5,附属中心分区热力,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p114_图4-6,英文,图,D6,D6,资助学额空间分布,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p116_图4-8,英文,图,D6,D6,中心与收费空间分布,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p117_图4-9,英文,图,D6,D6,邻里支援与照顾者分布,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p118_图4-10,英文,图,D6,D6,资助中心可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p119_图4-11,英文,图,D6,D6,非资助中心可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p120_图4-12,英文,图,D6,D6,资助中心可达性（0–2 岁）,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p121_图4-13,英文,图,D6,D6,非资助可达性（0–2 岁）,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p122_图4-14,英文,图,D6,D6,资助中心可达性（2–3 岁）,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p123_图4-15,英文,图,D6,D6,非资助可达性（2–3 岁）,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p124_图4-16,英文,图,D6,D6,幼儿中心学额可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p125_图4-17,英文,图,D6,D6,延长服务学额可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p126_图4-18,英文,图,D6,D6,互助幼儿中心可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p127_图4-19,英文,图,D6,D6,邻里支援学额可达性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p128_图4-20,英文,图,D6,D6,资助中心可负担性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p129_图4-21,英文,图,D6,D6,非资助中心可负担性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p130_图4-22,英文,图,D6,D6,附属中心可负担性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p131_图4-23,英文,图,D6,D6,非资助附属中心可负担性,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p140_图7-1,英文,图,D2,D2,使用独立中心的原因,yes,无,横条带数值
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p141_图7-3,英文,图,D2,D2,使用延长服务的原因,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p142_图7-5,英文,图,D2,D2,使用互助中心的原因,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p143_图7-7,英文,图,D2,D2,不使用幼儿中心的原因,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p144_图7-8,英文,图,D2,D2,不使用邻里支援的原因,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p190_图14-1,英文,图,D10,D10,两类服务的支付意愿分布,yes,无,两幅直方图
+HK-C-01b_The_evolution_of_early_childhood_education_policy_i_p005_图1,英文,图,D1,D1,学前开支时序,yes,无,
+HK-C-01b_The_evolution_of_early_childhood_education_policy_i_p011_图2,英文,图,D1,D1,教师资格提升时序,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p004_图1,英文,图,L10,P1,照护者心理健康理论框架,no,T12,双容器+嵌套+图例，T12 装不下
+HK-R-26_Das_2022_COVID-19_and_the_Elderlies_-_How_Safe_Are_H_p003_图1,英文,图,L10,P8,四城人均居住面积示意,no,无,3D 房间示意，无拓扑
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p007_图1,英文,图,D4,D4,人与题目的难度分布,yes,无,Wright map
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p008_图2,英文,图,L10,P9,五因子测量模型,no,无,SEM 路径图
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p009_图3,英文,图,D4,D4,人与题目的难度分布（15 题）,yes,无,Wright map
+PT-37_国际比较视角下老年社会服务体制的多样性_兼论中国老年社会服务体制的新结构化_林闽钢_王锴_2020__p004_图1,中文,图,L4,P8,六国照顾菱形并置,yes,T14,六个菱形并置比较
+PT-37_国际比较视角下老年社会服务体制的多样性_兼论中国老年社会服务体制的新结构化_林闽钢_王锴_2020__p006_图2,中文,图,L1,P2,国家与市场汇入社区再落家庭,yes,T01,伞形，下分七家庭
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p009_图1,英文,图,L10,待核,待核,no,无,待核：只裁到正文一段
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p017_图8,英文,图,L10,待核,待核,no,无,待核：只裁到正文一段
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p019_图10,英文,图,D2,D2,各国费用负担横条,yes,无,
+CN-01_社会照顾_作为社会政策研究的一种新兴范式_岳经纶_p005_图1,中文,图,D1,D1,家庭福利公共支出时序,yes,无,
+CN-16_打造_渴望_经纪人的工作自主性与劳动控制_以上海HH家政公司为例_p014_图1,中文,图,L10,P2,现实与理想渴望经公司改造,no,T03,上半可套 T03，下半另有五格横条
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p014_图1-1,中文,图,D1,D1,全国与 C 市出生率对比,yes,无,
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p031_图1-3,中文,图,L6,P1,研究思路与问题逐段对应,yes,T05,左链直连右容器，无括号
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p034_图2-1,中文,图,L5,P5,AGIL 四功能象限,yes,T07,2×2，右下格再分四
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p045_图2-2,中文,图,L10,P1,家庭养老困境理论框架,no,T02,纵向五段加回路，T02 装不下
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p068_图3-1,中文,图,D1,D1,出生率与老龄化时序,yes,无,
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p159_图6-1,中文,图,L4,P9,家庭发展能力四维构成,yes,T14,空心粗箭头
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p169_图7-1,中文,图,L5,P5,家庭禀赋与照料意愿四象限,yes,T13,两轴切四格
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p170_图7-2,中文,图,L10,P2,政策工具按家庭类型配置,no,无,左一分四再合二，右三轴
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p180_图7-3,中文,图,L4,P2,政府市场社会多元参与,yes,T14,
+EN-15_Building_a_European_Care_Regime_EU_Governance_of_Natio_p009_图1,英文,图,D2,D2,各年政策建议类型堆叠,yes,无,
+EN-15_Building_a_European_Care_Regime_EU_Governance_of_Natio_p010_图2,英文,图,D2,D2,政策框架占比堆叠,yes,无,百分比堆叠
+EN-22_Aging_Out_of_Place_in_Singapore_Effects_of_Fragmented__p004_图1,英文,图,D10,D10,老龄化率与预期寿命双轴,yes,无,柱线双轴
+NE-01_多源流视角下我国长期护理保险制度的构建逻辑_p002_图1,中文,图,L3,P1,多源流三组条件清单,yes,无,纯括号分组，无连线
+NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p007_图1,英文,图,L3,P5,不确定性三档连续带,yes,无,楔形轴加三档
+NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p010_图2,英文,图,L5,P4,试点三阶段与五维推进,yes,T07,列间有推进箭头
+NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p021_图3,英文,图,L5,P5,工具与阶段的学习矩阵,yes,T07,
+NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p014_图2,中文,图,L2,P4,政策调适五步与三阶段,yes,无,双箭头加顶部回环
+EN-18_The_Politics_of_Care_Regimes_in_East_Asia_Reconfigurin_p006_图1,英文,图,D10,D10,两国三时点双折线,yes,无,上下两幅
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p002_图1,中文,图,D2,D2,各地区政策覆盖堆叠,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p004_图2,中文,图,D2,D2,各国覆盖率分组柱,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p004_图3,中文,图,D2,D2,各国政府资助比例,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p005_图4,中文,图,D2,D2,各国缺乏照料比例,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p006_图5,中文,图,D2,D2,各国人均 GDP,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p007_图6,中文,图,D2,D2,各国人均长护费用,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p008_图8,中文,图,D2,D2,女性劳动参与率变化,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p013_图9,中文,图,D10,D10,失能失智四子图,yes,无,2×2 子图
+EN-01_Kocak_Celebi_2026_Visible-but-precarious_p011_图1,英文,图,D9,D9,四组词共现网络,yes,无,2×2 网络
+EN-03_Whitworth_2026_Activating-relational-welfare_p004_图1,英文,图,L2,P4,关系型福利四层级递进,yes,无,四列加底部连续轴
+EN-03_Whitworth_2026_Activating-relational-welfare_p015_图2,英文,图,L10,P6,关系型福利特征清单,no,无,条目式文本框
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p008_图1,中文,图,D2,D2,三种条件下的共创意愿,yes,无,整页裁切，含页眉
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p012_图2,中文,图,D10,D10,两实验条件与交互效应,yes,无,同页两图，裁切重复
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p012_图3,中文,图,D10,D10,交互效应与柱图同页,yes,无,同页两图，裁切重复
+CN-01_胡晓东-涂英琪_数字偏好_技能失衡与制度性摩擦_数字政务服务中行政负担年龄群体差异的解释性研究_p004_图1,中文,图,L9,P7,混合方法三阶段设计,yes,无,阶段容器加大块箭头
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p003_图1,中文,图,D10,D10,主客观收入差距双折线,yes,无,上下两幅
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p004_图1,英文,图,L2,P3,两阶段招募与剔除流程,yes,无,侧向剔除框，无编号路径
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p006_图2,英文,图,L10,P8,访谈对话摘录（参与者 76）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p006_图3,英文,图,L10,P8,访谈对话摘录（参与者 51）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p007_图5,英文,图,L10,P8,访谈对话摘录（参与者 12）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p007_图6,英文,图,L10,P8,访谈对话摘录（参与者 19）,no,无,摘录加正文，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p008_图7,英文,图,L10,P8,访谈对话摘录（参与者 39）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p008_图8,英文,图,L10,P8,访谈对话摘录（参与者 43）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p008_图9,英文,图,L10,P8,访谈对话摘录（参与者 95）,no,无,摘录阵列，无拓扑
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p009_图10,英文,图,L10,P8,访谈对话摘录（参与者 42）,no,无,摘录阵列，无拓扑
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p003_图1,英文,图,L2,P3,六步实验流程,yes,无,单行六步加两处回环
+EN-16_Burchardt_2025_reframing-LTC_p007_表1,英文,表,B4,B4,界定变量定义与测量,yes,无,
+EN-16_Burchardt_2025_reframing-LTC_p013_表2,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+EN-21_Courtin_2014_carer-policies-EU_p029_表1,英文,表,B13,B13,列出量表题项与取值,no,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p161_表3-1,英文,表,B8,B8,横向比较国别或制度安排,no,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p167_表3-2,英文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p222_表4-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p230_表4-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p232_表4-3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p237_表4-4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p305_表5-1,英文,表,B14,B14,情景参数设定,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p306_表5-2,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p306_表5-1,英文,表,B14,B14,重复件说明,yes,无,题注误抓正文，与表 5.1 重复
+EN-30_ILO_2018_care-work-and-care-jobs_p313_表5-3,英文,表,B14,B14,情景参数设定,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p314_表5-4,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+EN-30_ILO_2018_care-work-and-care-jobs_p317_表5-5,英文,表,B14,B14,情景参数设定,yes,无,
+家庭照护为何错位_长护险政策学习的多源流分析_p006_表1,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+家庭照护为何错位_长护险政策学习的多源流分析_p009_表2,中文,表,B12,B12,按时间或阶段排列事项,yes,无,
+HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p007_表1,英文,表,B13,B13,列出量表题项与取值,yes,无,
+HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p008_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-E-01_Barriers_to_an_effective_voucher_programme_for_commu_p009_表3,英文,表,B14,B14,发现汇总,yes,无,发现汇总表，非变量表
+HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p002_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p002_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-E-02_Factors_affecting_long-term_care_use_in_Hong_Kong_p003_表3,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-E-03_Capacity_building_for_dementia_care_in_community_car_p004_表1,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-E-03_Capacity_building_for_dementia_care_in_community_car_p005_表2,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-E-03_Capacity_building_for_dementia_care_in_community_car_p007_表3,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-E-03_Capacity_building_for_dementia_care_in_community_car_p008_表4,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-E-04_JC_Stand-by-U_in-home_respite_service_model_-_study__p007_表1,英文,表,B13,B13,列出量表题项与取值,no,无,
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p005_表1,英文,表,B11,B11,登记访谈对象与资料,yes,无,
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p006_表3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,"题注只到""Table 3:""，画面为人口学特征表"
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p006_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p010_表4,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-E-05_Experience_of_a_demand-side_subsidy_scheme_for_resid_p011_表4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p026_表2-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p033_表2-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p035_表2-4,英文,表,B8,B8,横向比较国别或制度安排,yes,无,字数 0，图内文字未提取，按七地比较推定
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p037_表2-5,英文,表,B4,B4,界定变量定义与测量,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p040_表2-6,英文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p046_表2-7,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p052_表2-8,英文,表,B8,B8,横向比较国别或制度安排,no,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p058_表3-1,英文,表,B4,B4,界定变量定义与测量,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p060_表3-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p065_表3-3,英文,表,B14,B14,单项资助计划要素,yes,无,单项资助计划要素表
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p073_表4-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p075_表4-2,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p088_表6-1,英文,表,B14,B14,政策建议清单,no,无,建议清单
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p139_表7-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p148_表9-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p149_表9-3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p160_表9-10,英文,表,B5,B5,交代样本、抽样与加权,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p162_表9-11,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p163_表9-12,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p164_表9-13,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p165_表9-14,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p166_表9-15,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p167_表9-16,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p169_表9-17,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p170_表9-18,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p171_表9-19,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p173_表9-20,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p174_表9-21,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p175_表9-22,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p176_表9-23,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p176_表9-24,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p181_表11-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p182_表11-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p188_表14-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01_Consultancy_Study_on_the_Long-term_Development_of_Ch_p189_表14-5,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-01b_The_evolution_of_early_childhood_education_policy_i_p010_表1,英文,表,B12,B12,按时间或阶段排列事项,no,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p031_表5,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,题注抓到正文段落，表为方差分析
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p038_表10,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,"题注仅""表10 乙""，按表头为分组时数"
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p039_表11,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,"题注仅""表11""，按表头为组别×时段均值"
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p041_表11,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,"题注仅""表11 乙""，同表11"
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p042_表11,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,"题注仅""表11 丙""，同表11"
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p044_表12,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p047_表13,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p049_表15,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p049_表14,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p054_表15,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p058_表16,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p062_表17,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p068_表18,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p072_表19,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p087_表20,中文,表,B14,B14,家长意见摘录,yes,无,家长意见摘录
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p090_表22,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表25,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表26,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p092_表27,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p093_表28,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p094_表29,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p094_表30,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表31,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表32,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p095_表33,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p100_表34,中文,表,B11,B11,登记访谈对象与资料,yes,无,焦点小组受访教师名单
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p116_表35,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p119_表36,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p120_表37,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p121_表38,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p122_表39,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p124_表40,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p125_表41,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p126_表43,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p127_表44,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p135_表45,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-C-04_到校学前康复服务试验计划成效评估顾问研究最终报告_p137_表47,中文,表,B14,B14,困难与建议清单,yes,无,困难与建议清单
+HK-C-04b_Evaluative_Study_on_Tier_1_Support_Services_-_Final_p004_表1,英文,表,B14,B14,整页说明,no,无,整页说明，非单表
+HK-C-04b_Evaluative_Study_on_Tier_1_Support_Services_-_Final_p053_表32,英文,表,B14,B14,服务规划安排,no,无,题注仅编号，服务规划安排表
+HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p003_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p004_表4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-08_Tam_et_al_2025_Integrated_Care_at_Home_in_Hong_Kong_p005_表5,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-R-10_Woo_et_al_2024_Implementing_Aging_in_Place_in_Hong_K_p004_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p006_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p007_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p008_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p008_表3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p009_表3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p010_表4,英文,表,B3,B3,给出变量间相关系数,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p010_表5,英文,表,B3,B3,给出变量间相关系数,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p011_表5,英文,表,B3,B3,给出变量间相关系数,no,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p011_表6,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p012_表6,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-R-18_Lee_et_al_2024_Caregiver_Employees_Mental_Well-Being_p013_表7,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p005_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p006_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p007_表1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p008_表2,英文,表,B3,B3,给出变量间相关系数,yes,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p008_表3,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-R-19_Fong_et_al_2022_Depression_Anxiety_and_Stress_on_Car_p009_表4,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p349_表1-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p350_表1-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p350_表1-3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p351_表1-4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p352_表1-5,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p353_表1-6,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p353_表1-7,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p354_表1-8,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p355_表1-9,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p356_表1-10,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p356_表1-11,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p357_表1-12,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p358_表1-13,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p360_表1-16,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p361_表1-17,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p362_表1-18,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p362_表1-19,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p363_表1-20,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p363_表1-21,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p364_表1-22,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p364_表1-23,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p365_表2-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p365_表2-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p366_表2-3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p366_表2-4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p367_表2-5,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p367_表2-6,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p368_表2-7,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p368_表2-8,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p369_表2-9,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p369_表2-10,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-11,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-12,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p370_表2-13,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p371_表2-14,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p371_表2-15,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p372_表2-16,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p372_表2-17,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p373_表2-18,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p373_表2-19,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p374_表2-20,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p374_表2-21,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p375_表2-22,英文,表,B14,B14,代际经济往来,yes,无,同源推定：HK-R-22 博士论文表组；家庭经济往来表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p375_表2-23,英文,表,B14,B14,代际经济往来,yes,无,同源推定：HK-R-22 博士论文表组；家庭经济往来表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-24,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-25,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p376_表2-26,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p377_表2-27,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p378_表2-28,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p379_表4-1,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p379_表4-2,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p380_表4-3,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p382_表5-1,英文,表,B14,B14,轮候名单与时长,yes,无,同源推定：HK-R-22 博士论文表组；轮候数据表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p383_表5-2,英文,表,B14,B14,宏观经济指标序列,yes,无,同源推定：HK-R-22 博士论文表组；宏观经济表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p384_表5-3,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p385_表5-4,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p386_表5-5,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p387_表5-6,英文,表,B14,B14,轮候名单与时长,yes,无,同源推定：HK-R-22 博士论文表组；轮候数据表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p388_表7-1,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p389_表7-2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p389_表7-3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p390_表7-4,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p391_表7-5,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p392_表7-6,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p393_表7-7,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p394_表7-8,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-9,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-10,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p395_表7-11,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-12,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-13,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p396_表7-14,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p397_表7-15,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p398_表7-16,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p399_表7-17,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p400_表7-18,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p401_表7-19,英文,表,B14,B14,住户经济状况,yes,无,同源推定：HK-R-22 博士论文表组；经济状况表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p401_表7-20,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p402_表7-21,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-22,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-23,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p403_表7-24,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p404_表7-25,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p404_表7-26,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-27,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-28,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p405_表7-29,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-30,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-31,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p406_表7-32,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p407_表7-33,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p409_表7-35,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p409_表7-36,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p410_表7-37,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p411_表7-38,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p412_表7-39,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p413_表7-40,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p414_表7-41,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p415_表7-42,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p416_表8-1,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p416_表8-2,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p417_表8-3,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p417_表8-4,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-5,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-6,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p418_表8-7,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p419_表8-8,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p419_表8-9,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p420_表8-10,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p420_表8-11,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p421_表8-12,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p421_表8-13,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p422_表8-14,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p422_表8-15,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p423_表8-16,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p424_表8-17,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p424_表8-18,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p425_表8-19,英文,表,B14,B14,机构收支与账目,yes,无,同源推定：HK-R-22 博士论文表组；财务收支表
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p427_表9-3,英文,表,B14,B14,院内活动类型清单,yes,无,同源推定：HK-R-22 博士论文表组；活动清单
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p433_表9-14,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p433_表9-15,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p434_表9-16,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p434_表9-17,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p435_表9-18,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p435_表9-19,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-22_博士论文_2015_Residential_care_for_frail_and_marginalise_p436_表9-20,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-22 博士论文表组
+HK-R-24_Ho_Chan_2025_Enhancing_Mental_Health_Services_in_RCH_p009_表1,英文,表,B6,B6,列出案例、地区或机构清单,yes,无,
+HK-R-30_Chen_et_al_2022_Stress_in_Balancing_Work_and_Family__p007_表2,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p005_表1,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p010_表3,英文,表,B4,B4,界定变量定义与测量,no,无,画面为信度/效度表，与题注不符
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p011_表4,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p011_表5,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+HK-R-32_Hui_et_al_2025_Development_and_Validation_of_Child_O_p012_表6,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p017_表2-1,中文,表,B13,B13,列出量表题项与取值,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p018_表2-2,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,同源推定：HK-R-37 表组
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p019_表2-3,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p031_表3-1,中文,表,B14,B14,政策措施清单,yes,无,政策措施清单
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p033_表3-2,中文,表,B6,B6,列出案例、地区或机构清单,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p035_表3-3,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p037_表3-4,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p038_表3-5,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p039_表3-6,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p040_表3-7,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+HK-R-37_香港青年协会_2025_从照顾双方视角看居家照顾支援_p105_表1,中文,表,B14,B14,政策措施清单,yes,无,政策措施清单
+PT-38_Do_Non-Profit_Operators_Provide_Higher_Quality_of_Care_p018_表1,英文,表,B4,B4,界定变量定义与测量,no,无,
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p005_表1,英文,表,B14,B14,指标表说明,yes,无,题注误抓正文，画面为指标表
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p006_表1,英文,表,B4,B4,界定变量定义与测量,yes,无,
+PT-50_欧盟儿童服务可及性政策简报_Eurofound_2023__p026_表2,英文,表,B4,B4,界定变量定义与测量,yes,无,
+CN-01_社会照顾_作为社会政策研究的一种新兴范式_岳经纶_p004_表1,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+CN-18_长期护理保险会挤出家庭照护吗_基于2011_2018年CHARLS数据的实证分析_p009_表3,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+CN-18_长期护理保险会挤出家庭照护吗_基于2011_2018年CHARLS数据的实证分析_p011_表5,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p019_表1-1,中文,表,B14,B14,政策规划清单,yes,无,政策规划清单
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p023_表1-2,中文,表,B4,B4,界定变量定义与测量,yes,无,
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p026_表1-3,中文,表,B14,B14,概念比较,yes,无,概念比较表
+CN-22_家庭现代化背景下失能老人家庭养老困境与支持政策研究_基于C市的调查_p121_表5-1,中文,表,B6,B6,列出案例、地区或机构清单,yes,无,
+EN-15_Building_a_European_Care_Regime_EU_Governance_of_Natio_p005_表1,英文,表,B4,B4,界定变量定义与测量,yes,无,分析框架表，非编码表
+EN-22_Aging_Out_of_Place_in_Singapore_Effects_of_Fragmented__p005_表1,英文,表,B6,B6,列出案例、地区或机构清单,yes,无,
+NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p011_表1,英文,表,B6,B6,列出案例、地区或机构清单,no,无,
+NE-03_Issue_uncertainty_and_selections_of_policy_instruments_p016_表2,英文,表,B14,B14,政策调整指引,no,无,政策调整指引
+NE-09_中国政府创新扩散过程中的政策变迁模式_央地互动视角下上海自贸区的政策试验研究_p004_表2,中文,表,B14,B14,问题与措施对应,yes,无,问题与计划措施对应表
+NE-09_中国政府创新扩散过程中的政策变迁模式_央地互动视角下上海自贸区的政策试验研究_p006_表4,中文,表,B14,B14,案例表,yes,无,题注误抓正文，按上下文为案例表
+NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p007_表3,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p008_表4,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+NE-10_政策试点推广的多重逻辑_基于我国智慧城市试点的分析_p009_表5,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+NE-11_从地方探索到中央推广_政府创新扩散的影响机制_基于_36_个案例的清晰集定性比较分析_p005_表4,中文,表,B9,B9,呈现真值表与组态解,yes,无,
+NE-11_从地方探索到中央推广_政府创新扩散的影响机制_基于_36_个案例的清晰集定性比较分析_p008_表6,中文,表,B9,B9,呈现真值表与组态解,yes,无,
+NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p006_表1,中文,表,B7,B7,给出文本编码框架与类目,yes,无,裁到正文，编码表未入画
+NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p013_表2,中文,表,B9,B9,呈现真值表与组态解,yes,无,
+NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p015_表3,中文,表,B9,B9,呈现真值表与组态解,yes,无,
+NE-12_地方政府的政策调适_组织适应与策略组合_一项质性元分析_p015_表4,中文,表,B9,B9,呈现真值表与组态解,yes,无,
+EN-18_The_Politics_of_Care_Regimes_in_East_Asia_Reconfigurin_p006_表3,英文,表,B8,B8,横向比较国别或制度安排,no,无,
+EN-18_The_Politics_of_Care_Regimes_in_East_Asia_Reconfigurin_p007_表4,英文,表,B8,B8,横向比较国别或制度安排,no,无,
+EN-12_Similar_and_Yet_So_Different_Cash-for-Care_in_Six_Euro_p012_表2,英文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-12_Similar_and_Yet_So_Different_Cash-for-Care_in_Six_Euro_p015_表3,英文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p003_表1,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p010_表2,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p015_表3,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-32_学术研究_长期护理政策的国际经验与中国探索_p016_表4,中文,表,B8,B8,横向比较国别或制度安排,yes,无,
+EN-01_Kocak_Celebi_2026_Visible-but-precarious_p013_表1,英文,表,B6,B6,列出案例、地区或机构清单,yes,无,
+EN-01_Kocak_Celebi_2026_Visible-but-precarious_p013_表2,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+EN-01_Kocak_Celebi_2026_Visible-but-precarious_p014_表3,英文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+Reducing_waiting_times_in_the_Italian_NHS_p021_表1,中文,表,B14,B14,问题与措施对应,yes,无,问题与措施对应表
+Reducing_waiting_times_in_the_Italian_NHS_p022_表2,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+Reducing_waiting_times_in_the_Italian_NHS_p022_表1,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+muu009_p004_表1,英文,表,B4,B4,界定变量定义与测量,no,无,负担类型与实例对照
+muu009_p012_表2,英文,表,B7,B7,给出文本编码框架与类目,yes,无,
+muu009_p013_表2,英文,表,B7,B7,给出文本编码框架与类目,yes,无,
+多元主体共担何以重塑家庭兜底责任_中芬养老服务体系的比较分析_撒浩轩_p006_表1,中文,表,B7,B7,给出文本编码框架与类目,yes,无,"题注仅""表1""，编码框架"
+多元主体共担何以重塑家庭兜底责任_中芬养老服务体系的比较分析_撒浩轩_p007_表1,中文,表,B7,B7,给出文本编码框架与类目,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p006_表1,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p008_表3,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p009_表4,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p011_表6,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p011_表7,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+雪中送炭__信息框架助推民众参与政务AI内容共创的调查实验研究_p012_表8,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-01_胡晓东-涂英琪_数字偏好_技能失衡与制度性摩擦_数字政务服务中行政负担年龄群体差异的解释性研究_p004_表1,中文,表,B13,B13,列出量表题项与取值,yes,无,
+CN-01_胡晓东-涂英琪_数字偏好_技能失衡与制度性摩擦_数字政务服务中行政负担年龄群体差异的解释性研究_p008_表4,中文,表,B1,B1,报告样本或指标的分布与均值,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p011_表1,中文,表,B4,B4,界定变量定义与测量,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p013_表2,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p017_表6,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p017_表7,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p018_表8,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p018_表9,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+CN-04_杨雨萱-岳经纶-刘派诚_社会支出对居民收入差距感知的影响研究_基于政策反馈理论的实证分析_p020_表11,中文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+EN-01_Tarshish_Unseen_and_unheard_recognition_and_its_role_i_p005_表1,英文,表,B4,B4,界定变量定义与测量,no,无,
+EN-02_Meers-Stojanovic-Tomlinson_Of_Burdens_and_Bots_How_Ben_p005_表1,英文,表,B1,B1,报告样本或指标的分布与均值,no,无,
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p004_表1,英文,表,B2,B2,汇报模型估计与显著性检验,yes,无,
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p004_表2,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p005_表3,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p005_表4,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,
+EN-03_Simonse等_Reclaims_as_Administrative_Burden_Experimenta_p006_表5,英文,表,B2,B2,汇报模型估计与显著性检验,no,无,

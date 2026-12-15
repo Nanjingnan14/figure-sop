@@ -1,0 +1,31 @@
+\documentclass[UTF8,zihao=-4]{ctexart}
+\usepackage{booktabs,array}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\setmainfont{Times New Roman}
+\setCJKmainfont{SimSun}
+\pagestyle{empty}
+\begin{document}
+\begin{table}[htbp]
+\centering
+\fontsize{9pt}{11.5pt}\selectfont
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{15.6cm}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+ & (1) OLS & (2) OLS & (3) OLS & (4) OLS \\
+ & \shortstack{收入差距\\感知指数} & \shortstack{社会保障\\满意度} & \shortstack{收入差距\\感知指数} & \shortstack{社会保障\\满意度} \\
+\midrule
+\shortstack[l]{社会支出占\\GDP 百分比} & \shortstack{0.170$^{***}$\\ (0.019)} & \shortstack{2.874$^{***}$\\ (0.212)} & \shortstack{0.428$^{***}$\\ (0.018)} & \shortstack{7.085$^{***}$\\ (0.274)} \\
+控制变量 & 否 & 否 & 是 & 是 \\
+常数项 & \shortstack{0.383$^{***}$\\ (0.003)} & \shortstack{6.033$^{***}$\\ (0.037)} & \shortstack{0.139$^{***}$\\ (0.048)} & \shortstack{$-$10.954$^{***}$\\ (0.707)} \\
+\midrule
+$R^2$ & 0.004 & 0.005 & 0.45 & 0.09 \\
+$N$ & 35\,011 & 35\,011 & 35\,011 & 35\,011 \\
+\bottomrule
+\end{tabular*}
+\par\vspace{4pt}
+\begin{minipage}{15.6cm}
+\fontsize{8.5pt}{11pt}\selectfont
+注：* $p<0.10$，** $p<0.05$，*** $p<0.01$。
+\end{minipage}
+\end{table}
+\end{document}

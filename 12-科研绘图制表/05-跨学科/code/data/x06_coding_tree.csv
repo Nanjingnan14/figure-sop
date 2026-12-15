@@ -1,0 +1,31 @@
+﻿L1_zh,L1_en,L2_zh,L2_en,L3_zh,L3_en,quote_id,quote_zh,quote_en,kappa
+制度约束,Institution,准入规则,Entry rules,资质门槛,Credential bar,Q01,证书要齐全,Papers first,0.84
+制度约束,Institution,准入规则,Entry rules,审批周期,Approval wait,Q02,等了一整年,Waited a year,0.79
+制度约束,Institution,考核压力,Appraisal,指标留痕,Paper trail,Q03,材料要留痕,Paper trail,0.81
+制度约束,Institution,考核压力,Appraisal,排名通报,Monthly rank,Q04,月月都排名,Monthly ranking,0.88
+制度约束,Institution,资源配给,Resources,经费缺口,Funding gap,Q05,经费总不够,Funds too low,0.76
+制度约束,Institution,资源配给,Resources,人手不足,Understaffed,Q06,一个人顶三,Short-staffed,0.91
+组织实践,Practice,分工协作,Task division,岗位兼任,Dual posts,Q07,身兼两个岗,Two posts,0.73
+组织实践,Practice,分工协作,Task division,交接断层,Handover gap,Q08,交接就断档,Handover breaks,0.82
+组织实践,Practice,资源投入,Resource input,设备闲置,Idle gear,Q09,设备没人用,Idle gear,0.68
+组织实践,Practice,资源投入,Resource input,外部依赖,Dependency,Q10,全靠外面撑,Outside help,0.77
+组织实践,Practice,培训机会,Training,入职培训,Induction,Q11,培训走过场,Induction in name,0.71
+组织实践,Practice,培训机会,Training,在职进修,Self-funded,Q12,进修靠自费,Self-funded,0.86
+专业认同,Identity,角色边界,Role boundary,职责模糊,Blurred role,Q13,不知该管啥,Unclear duties,0.8
+专业认同,Identity,角色边界,Role boundary,越位承担,Overreach,Q14,什么都得干,Do everything,0.74
+专业认同,Identity,价值冲突,Value conflict,效率优先,Efficiency first,Q15,先看指标数,Targets first,0.83
+专业认同,Identity,价值冲突,Value conflict,案主中心,Client focus,Q16,要听当事人,Listen first,0.9
+专业认同,Identity,职业发展,Career path,晋升通道,No ladder,Q17,晋升看不到,No promotion,0.72
+专业认同,Identity,职业发展,Career path,专业自主,Autonomy,Q18,方案自己定,Own the plan,0.85
+关系网络,Network,正式支持,Formal support,上级督导,Supervision,Q19,督导很管用,Supervision ok,0.78
+关系网络,Network,正式支持,Formal support,外部专家,Few experts,Q20,专家来得少,Experts rare,0.66
+关系网络,Network,非正式关系,Informal ties,同乡纽带,Hometown tie,Q21,老乡好说话,Hometown trust,0.87
+关系网络,Network,非正式关系,Informal ties,人情往来,Favours owed,Q22,欠了人情债,Favours owed,0.75
+关系网络,Network,组织信任,Org. trust,同事互助,Peer backup,Q23,同事肯搭手,Peers pitch in,0.92
+关系网络,Network,组织信任,Org. trust,制度信任,Low trust,Q24,不太信制度,Little trust,0.69
+情感体验,Emotion,消极情绪,Negative affect,疲惫耗竭,Exhausted,Q25,累到不想动,Too tired,0.89
+情感体验,Emotion,消极情绪,Negative affect,委屈无力,Unheard,Q26,有苦说不出,No one listens,0.81
+情感体验,Emotion,消极情绪,Negative affect,离职意向,Leaving soon,Q27,想换份工作,Want to leave,0.77
+情感体验,Emotion,积极情绪,Positive affect,成就体验,Achievement,Q28,帮到就开心,Helped someone,0.84
+情感体验,Emotion,积极情绪,Positive affect,意义感,Meaning,Q29,觉得值了,Worth it,0.79
+情感体验,Emotion,积极情绪,Positive affect,团队归属,Belonging,Q30,像一家人,Like a family,0.86

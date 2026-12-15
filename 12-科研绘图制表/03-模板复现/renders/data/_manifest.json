@@ -1,0 +1,403 @@
+[
+ {
+  "code": "D1",
+  "lang": "zh",
+  "stem": "D1_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   50.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D1",
+  "lang": "en",
+  "stem": "D1_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   56.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D2",
+  "lang": "zh",
+  "stem": "D2_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   62.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#000000"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D2",
+  "lang": "en",
+  "stem": "D2_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   70.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#000000"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D3",
+  "lang": "zh",
+  "stem": "D3_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   47.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#000000"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D3",
+  "lang": "en",
+  "stem": "D3_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   53.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#000000"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D4",
+  "lang": "zh",
+  "stem": "D4_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   108.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#000000"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D4",
+  "lang": "en",
+  "stem": "D4_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   120.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#000000"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D5",
+  "lang": "zh",
+  "stem": "D5_zh",
+  "target_w_mm": 170,
+  "figsize_mm": [
+   170,
+   116.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D5",
+  "lang": "en",
+  "stem": "D5_en",
+  "target_w_mm": 180,
+  "figsize_mm": [
+   180,
+   123.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D6",
+  "lang": "zh",
+  "stem": "D6_zh",
+  "target_w_mm": 170,
+  "figsize_mm": [
+   170,
+   121.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D6",
+  "lang": "en",
+  "stem": "D6_en",
+  "target_w_mm": 180,
+  "figsize_mm": [
+   180,
+   129.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#E8F0F7",
+   "#B7D2E8",
+   "#6FA8CE",
+   "#2C6EA8",
+   "#08306B"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D7",
+  "lang": "zh",
+  "stem": "D7_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   62.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D7",
+  "lang": "en",
+  "stem": "D7_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   70.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D8",
+  "lang": "zh",
+  "stem": "D8_zh",
+  "target_w_mm": 170,
+  "figsize_mm": [
+   170,
+   76.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D8",
+  "lang": "en",
+  "stem": "D8_en",
+  "target_w_mm": 180,
+  "figsize_mm": [
+   180,
+   80.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D9",
+  "lang": "zh",
+  "stem": "D9_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   62.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#6E6E6E"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D9",
+  "lang": "en",
+  "stem": "D9_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   70.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#000000",
+   "#6E6E6E"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D10",
+  "lang": "zh",
+  "stem": "D10_zh",
+  "target_w_mm": 170,
+  "figsize_mm": [
+   170,
+   125.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73",
+   "#000000"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D10",
+  "lang": "en",
+  "stem": "D10_en",
+  "target_w_mm": 180,
+  "figsize_mm": [
+   180,
+   132.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00",
+   "#009E73",
+   "#000000"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D11",
+  "lang": "zh",
+  "stem": "D11_zh",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   80.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00"
+  ],
+  "font_min_pt": 7.5
+ },
+ {
+  "code": "D11",
+  "lang": "en",
+  "stem": "D11_en",
+  "target_w_mm": 90,
+  "figsize_mm": [
+   90,
+   90.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2",
+   "#E69F00"
+  ],
+  "font_min_pt": 6
+ },
+ {
+  "code": "D7",
+  "lang": "zh_journal",
+  "stem": "D7_zh_journal",
+  "target_w_mm": 80,
+  "figsize_mm": [
+   80,
+   76.0
+  ],
+  "span": "单栏",
+  "colors": [
+   "#0072B2"
+  ],
+  "font_min_pt": 7
+ },
+ {
+  "code": "D8",
+  "lang": "zh_journal",
+  "stem": "D8_zh_journal",
+  "target_w_mm": 170,
+  "figsize_mm": [
+   170,
+   90.0
+  ],
+  "span": "通栏",
+  "colors": [
+   "#000000",
+   "#0072B2"
+  ],
+  "font_min_pt": 7
+ }
+]

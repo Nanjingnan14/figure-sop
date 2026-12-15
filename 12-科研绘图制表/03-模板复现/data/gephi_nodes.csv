@@ -1,0 +1,19 @@
+﻿Id,Label,Label_en,Degree,WeightedDegree
+n01,长期护理保险,LTC insurance,7,46
+n02,医保统筹,Health insurance pooling,3,22
+n03,经办能力,Administrative capacity,3,15
+n04,基层卫生,Primary care,4,16
+n05,家庭照护,Family care,4,23
+n06,养老服务,Elderly services,3,16
+n07,财政投入,Fiscal input,2,9
+n08,部门协同,Inter-agency coordination,3,14
+n09,数字平台,Digital platform,4,17
+n10,资格评估,Eligibility assessment,4,22
+n11,失能等级,Disability grading,3,17
+n12,服务包,Service package,4,16
+n13,定点机构,Designated providers,4,15
+n14,照护者支持,Carer support,2,10
+n15,喘息服务,Respite care,2,9
+n16,医养结合,Medical-nursing integration,3,12
+n17,待遇水平,Benefit level,3,16
+n18,覆盖范围,Coverage,2,11

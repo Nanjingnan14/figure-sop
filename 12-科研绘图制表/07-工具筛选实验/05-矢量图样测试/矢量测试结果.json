@@ -1,0 +1,15 @@
+{
+  "pymupdf_svg_open": {
+    "drawings": 5,
+    "images": 0
+  },
+  "python_pptx": {
+    "svg": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x0000013AF50CC0E0>",
+    "png": "ok",
+    "pdf_images": 1
+  },
+  "matplotlib": {
+    "svg": "UnidentifiedImageError: cannot identify image file 'F:\\\\APPF\\\\workbuddy工作空间\\\\project-060-SOP总库\\\\12-科研绘图制",
+    "png": "ok, shape (400, 400, 3)"
+  }
+}
